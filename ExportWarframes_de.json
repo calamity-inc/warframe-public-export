@@ -1663,7 +1663,45 @@
                 {
                     "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
                     "abilityName": "Zorniger Vorsto\u00df",
-                    "description": "(TIPPEN) Kullervo f\u00fchrt einen Schweren Angriff aus, teleportiert sich dann zu seinem Ziel und schl\u00e4gt zu. Sein w\u00fctender Fokus erh\u00f6ht vor\u00fcbergehend seine Krit. Chance f\u00fcr Nahkampfwaffen.\r\n(HALTEN) Teleportiere zu einem beliebigen markierten Ort."
+                    "description": "(TIPPEN) Kullervo f\u00fchrt einen Schweren Angriff aus, teleportiert sich dann zu seinem Ziel und schl\u00e4gt zu. Sein w\u00fctender Fokus erh\u00f6ht vor\u00fcbergehend seine Krit. Chance f\u00fcr Nahkampfwaffen.\r\n(HALTEN) Teleportiere zu einem beliebigen markierten Ort. Teleportierst du dich in die N\u00e4he eines Feindes, schl\u00e4gst du mit einem schweren Angriff zu."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxBladesAbility",
+                    "abilityName": "Ausgleich",
+                    "description": "Kullervo umgibt sich mit Dolchen. Jeder Dolch, der einen Feind trifft, stellt seine Gesundheit wieder her, aber jeder, der einen Feind verfehlt, trifft Kullervo und verursacht etwas Schaden. Wenn Kullervo maximale Gesundheit hat, erh\u00e4lt er \u00dcberschutz von getroffenen Feinden."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxLinkAbility",
+                    "abilityName": "Kollektiver Fluch",
+                    "description": "Kullervo sendet einen Fluch aus, der Feinde belegt. Erleidet ein verfluchter Feind Schaden durch ihn, erhalten auch andere verfluchte Feinde einen Teil dieses Schadens."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxFieldAbility",
+                    "abilityName": "Sturm von Ukko",
+                    "description": "Der Void antwortet auf Kullervos Ruf mit einem Dolchsturm, der auf seine Feinde niederprasselt."
+                }
+            ],
+            "productCategory": "Suits"
+        },
+        {
+            "uniqueName": "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
+            "name": "Kullervo Prime",
+            "parentName": "/Lotus/Powersuits/PaxDuviricus/PaxDuviricusBaseSuit",
+            "description": "Die goldene Verhei\u00dfung von Kullervos Herkunft wurde durch sein t\u00fcckisches Schicksal grausam zunichtegemacht. Gib ihm seine W\u00fcrde zur\u00fcck und f\u00fchre ihn zu einer neuen, besseren Zukunft.",
+            "health": 1005,
+            "shield": 0,
+            "armor": 625,
+            "stamina": 3,
+            "power": 200,
+            "codexSecret": false,
+            "masteryReq": 0,
+            "sprintSpeed": 1.1,
+            "passiveDescription": "Kullervo verf\u00fcgt \u00fcber +|EFFICIENCY| % Effizienz schwerer Angriffe und +|WINDUP| % Ladegeschwindigkeit schwerer Angriffe f\u00fcr alle Nahkampfwaffen.",
+            "abilities": [
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
+                    "abilityName": "Zorniger Vorsto\u00df",
+                    "description": "(TIPPEN) Kullervo f\u00fchrt einen Schweren Angriff aus, teleportiert sich dann zu seinem Ziel und schl\u00e4gt zu. Sein w\u00fctender Fokus erh\u00f6ht vor\u00fcbergehend seine Krit. Chance f\u00fcr Nahkampfwaffen.\r\n(HALTEN) Teleportiere zu einem beliebigen markierten Ort. Teleportierst du dich in die N\u00e4he eines Feindes, schl\u00e4gst du mit einem schweren Angriff zu."
                 },
                 {
                     "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxBladesAbility",
@@ -2438,7 +2476,7 @@
             "power": 215,
             "codexSecret": false,
             "masteryReq": 0,
-            "longDescription": "Warframe Archiv \u2013 Einsatzbericht; Auszug:\r\n\r\nDa sa\u00dfen wir, festgeschnallt mit entsicherten Waffen und warteten auf den Ruck. Warteten auf den Tod. Durch das schmutzige Bullauge konnte ich die Sterne sehen und davor die Umrisse der Splitterschiffe, die sich vor der Solarschiene aufreihten. Bald w\u00fcrde sie uns erfassen und uns mit ihrer unvorstellbaren Kraft durch den Void schleudern, hinein in das Maul unseres Gegners.\r\n\r\nIch beobachtete, wie sich die Schiffe, eines nach dem anderen, in die L\u00e4nge zogen und verschwanden. Jedes einzelne vollgestopft mit Zero-Tech Soldaten, die die abgestandene Luft einatmeten und deren Finger sich um ihre Perkussionsgewehre klammerten. Jedes Schiff erf\u00fcllt mit der verzweifelten Angst vor der Ausl\u00f6schung. Unser Schiff w\u00fcrde den Sprung zuletzt machen. Unser Schiff hatte eine besondere Fracht.\r\n\r\nEs war zum gr\u00f6\u00dften Teil leer. Lediglich zehn Mann, wie ich, in die besten Zero-Tech Anz\u00fcge gepackt, die das Imperium aufbringen konnte... und 'es'. 'Es' stand zwischen den Sitzreihen, eine schlanke und augenlose Metallgestalt. Ein Tenno in einem Warframe. Vage menschlich, vage weiblich. War dies eine R\u00fcstung oder der kunstvolle Panzer des Monsters, das im Inneren lebte? Ich wurde in meine Gurte gepresst, als das Schiff sich seinem Ziel n\u00e4herte. Ich sah den Tenno dort stehen, frei im Raum. Pathetisch und golden schimmernd, unbeeindruckt von der Tr\u00e4gheit seiner Masse.\r\n\r\nIch war, bis zu diesem Moment, ein Tenno Leugner. Sie waren Geister, Propaganda, verzerrte Opfer der \u00c4ra des Void. Unm\u00f6glich real. Dennoch stand er leibhaftig vor mir. Das Imperium w\u00fcrde in seiner Verzweiflung die D\u00e4monen loslassen und auf das Beste hoffen. Vor wem f\u00fcrchteten wir uns mehr, vor dem Gegner oder vor diesem Monster? Unsere Waffen waren entsichert, f\u00fcr den Fall, dass er sich auf uns st\u00fcrzte. Dann war pl\u00f6tzlich alles egal. Der Ruck kam \u2013 und unsere Fenster wurden zu blendenden Scheiben. Als wir wieder etwas sehen konnten, war unser Schiff an einem anderen Ort, zertr\u00fcmmert und leblos.\r\n\r\nDie Luft entwich meinen Lungen, mein Gesichtsfeld f\u00fcllte sich mit Tod. Schiffstr\u00fcmmer verteilten sich wie Schnee in der Nacht. Die fremde, blaue Sonne lag dunkel und blendend hinter uns. Die zahllosen feingliedrigen Wurmschiffe unseres Feindes, von einem Gl\u00fchen umh\u00fcllt, wogten und verbrannten die \u00fcberlebenden Soldaten, wie mich. In diesem Moment starb ich. Ich wurde von einer R-Disc Welle ergriffen, die Strahlung goss sich \u00fcber meine rechte Seite und kochte Blut und Wasser in meinem K\u00f6rper. Meine Sicht erstarb, Ger\u00e4usche waren ged\u00e4mpft und rauschend. Ich konnte f\u00fchlen, wie die rechte Seite meines Gesichtes feucht wurde und zerfloss. \r\n\r\nIch tr\u00e4umte im Tod. Ich sah einen hellen Fleck, der sich wabernd auf mich zubewegte. An den metallenen Schnallen meines Anzugs f\u00fchlte ich einen Ruck in seine Richtung. Es erreichte mich, richtete sich auf \u2013 ein schimmerndes, metallenes Biest, hinter dem sich goldene Fl\u00fcgel ausbreiteten. Ein Engel. Er riss mich aus den Klauen des Todes. Ich konnte sp\u00fcren, wie sich meine Lungen f\u00fcllten, als er mich in seine Fl\u00fcgel h\u00fcllte. Sein Void-Schild gl\u00fchte bl\u00e4ulich unter den feindlichen Strahlen. Pl\u00f6tzlich ein Ruck der Beschleunigung; ich schloss meine Augen und klammerte mich an meinem Retter fest.\r\n\r\nIch erwachte auf dem Boden, der Stich von verbranntem Fleisch an meiner Seite und auf meinem Gesicht. Er stand \u00fcber mir, die Fl\u00fcgel waren verschwunden. Ich h\u00f6rte das Ger\u00e4usch von Waffenfeuer am Ende des Korridors. Die Mission war vielleicht noch zu retten, aber ich war im Begriff zu sterben und versuchte ihn mit einer Handbewegung zu verscheuchen. Als ich auf die F\u00fc\u00dfe gezerrt wurde, wurde mir zugleich eine Pistole in die Hand gedr\u00fcckt. Der Engel hatte mich gerettet, mich aus der H\u00f6lle gerissen, aber er w\u00fcrde mich nicht bemitleiden. Ich w\u00fcrde stehend sterben, an seiner Seite. Ich wandte meine unverletzte Seite den Sch\u00fcssen zu und hob die Pistole. Er nickte, seine ausgestreckte Hand wogte und pulsierte, als eine blaue Energie um mich herum aufgl\u00fchte. Er drehte sich um, zog sein Schwert und gemeinsam st\u00fcrzten wir uns in den Hagelsturm aus Tod und Feuer, der auf uns wartete.",
+            "longDescription": "Warframe Archiv \u2013 Einsatzbericht; Auszug: \r\n\r\nDa sa\u00dfen wir, festgeschnallt mit entsicherten Waffen und warteten auf den Ruck. Warteten auf den Tod. Durch das schmutzige Bullauge konnte ich die Sterne sehen und davor die Umrisse der Splitterschiffe, die sich vor der Solarschiene aufreihten. Bald w\u00fcrde sie uns erfassen und uns mit ihrer unvorstellbaren Kraft durch den Void schleudern, hinein in das Maul unseres Gegners. \r\n\r\nIch beobachtete, wie sich die Schiffe, eines nach dem anderen, in die L\u00e4nge zogen und verschwanden. Jedes einzelne vollgestopft mit Zero-Tech Soldaten, die die abgestandene Luft einatmeten und deren Finger sich um ihre Perkussionsgewehre klammerten. Jedes Schiff erf\u00fcllt mit der verzweifelten Angst vor der Ausl\u00f6schung. Unser Schiff w\u00fcrde den Sprung zuletzt machen. Unser Schiff hatte eine besondere Fracht.\r\n\r\nEs war zum gr\u00f6\u00dften Teil leer. Lediglich zehn Mann, wie ich, in die besten Zero-Tech Anz\u00fcge gepackt, die das Imperium aufbringen konnte... und 'es'. 'Es' stand zwischen den Sitzreihen, eine schlanke und augenlose Metallgestalt. Ein Tenno in einem Warframe. Vage menschlich, vage weiblich. War dies eine R\u00fcstung oder der kunstvolle Panzer des Monsters, das im Inneren lebte? Ich wurde in meine Gurte gepresst, als das Schiff sich seinem Ziel n\u00e4herte. Ich sah den Tenno dort stehen, frei im Raum. Pathetisch und golden schimmernd, unbeeindruckt von der Tr\u00e4gheit seiner Masse.\r\n\r\nIch war, bis zu diesem Moment, ein Tenno Leugner. Sie waren Geister, Propaganda, verzerrte Opfer der \u00c4ra des Void. Unm\u00f6glich real. Dennoch stand er leibhaftig vor mir. Das Imperium w\u00fcrde in seiner Verzweiflung die D\u00e4monen loslassen und auf das Beste hoffen. Vor wem f\u00fcrchteten wir uns mehr, vor dem Gegner oder vor diesem Monster? Unsere Waffen waren entsichert, f\u00fcr den Fall, dass er sich auf uns st\u00fcrzte. Dann war pl\u00f6tzlich alles egal. Der Ruck kam \u2013 und unsere Fenster wurden zu blendenden Scheiben. Als wir wieder etwas sehen konnten, war unser Schiff an einem anderen Ort, zertr\u00fcmmert und leblos.\r\n\r\nDie Luft entwich meinen Lungen, mein Gesichtsfeld f\u00fcllte sich mit Tod. Schiffstr\u00fcmmer verteilten sich wie Schnee in der Nacht. Die fremde, blaue Sonne lag dunkel und blendend hinter uns. Die zahllosen feingliedrigen Wurmschiffe unseres Feindes, von einem Gl\u00fchen umh\u00fcllt, wogten und verbrannten die \u00fcberlebenden Soldaten, wie mich. In diesem Moment starb ich. Ich wurde von einer R-Disc Welle ergriffen, die Strahlung goss sich \u00fcber meine rechte Seite und kochte Blut und Wasser in meinem K\u00f6rper. Meine Sicht erstarb, Ger\u00e4usche waren ged\u00e4mpft und rauschend. Ich konnte f\u00fchlen, wie die rechte Seite meines Gesichtes feucht wurde und zerfloss.\r\n\r\nIch tr\u00e4umte im Tod. Ich sah einen hellen Fleck, der sich wabernd auf mich zubewegte. An den metallenen Schnallen meines Anzugs f\u00fchlte ich einen Ruck in seine Richtung. Es erreichte mich, richtete sich auf \u2013 ein schimmerndes, metallenes Biest, hinter dem sich goldene Fl\u00fcgel ausbreiteten. Ein Engel. Er riss mich aus den Klauen des Todes. Ich konnte sp\u00fcren, wie sich meine Lungen f\u00fcllten, als er mich in seine Fl\u00fcgel h\u00fcllte. Sein Void-Schild gl\u00fchte bl\u00e4ulich unter den feindlichen Strahlen. Pl\u00f6tzlich ein Ruck der Beschleunigung; ich schloss meine Augen und klammerte mich an meinem Retter fest.\r\n\r\nIch erwachte auf dem Boden, der Stich von verbranntem Fleisch an meiner Seite und auf meinem Gesicht. Er stand \u00fcber mir, die Fl\u00fcgel waren verschwunden. Ich h\u00f6rte das Ger\u00e4usch von Waffenfeuer am Ende des Korridors. Die Mission war vielleicht noch zu retten, aber ich war im Begriff zu sterben und versuchte ihn mit einer Handbewegung zu verscheuchen. Als ich auf die F\u00fc\u00dfe gezerrt wurde, wurde mir zugleich eine Pistole in die Hand gedr\u00fcckt. Der Engel hatte mich gerettet, mich aus der H\u00f6lle gerissen, aber er w\u00fcrde mich nicht bemitleiden. Ich w\u00fcrde stehend sterben, an seiner Seite. Ich wandte meine unverletzte Seite den Sch\u00fcssen zu und hob die Pistole. Er nickte, seine ausgestreckte Hand wogte und pulsierte, als eine blaue Energie um mich herum aufgl\u00fchte. Er drehte sich um, zog sein Schwert und gemeinsam st\u00fcrzten wir uns in den Hagelsturm aus Tod und Feuer, der auf uns wartete.",
             "sprintSpeed": 1,
             "passiveDescription": "In der N\u00e4he befindliche Gegenst\u00e4nde werden zum einfachen Einsammeln zu Mag herangezogen.",
             "abilities": [
@@ -4269,6 +4307,48 @@
                     "abilityUniqueName": "/Lotus/Powersuits/Choir/Abilities/ChoirEruptAbility",
                     "abilityName": "H\u00f6henruhm",
                     "description": "Schwebe mit zerst\u00f6rerischer Macht. Verwende alt. Feuer, um Urteile zu detonieren und eine Explosion aus Jade-Licht zu verursachen. Feinde innerhalb des Radius von Lichturteil verst\u00e4rken die Explosion."
+                }
+            ],
+            "productCategory": "Suits"
+        },
+        {
+            "uniqueName": "/Lotus/Powersuits/Brysko/Brysko",
+            "name": "Brysko",
+            "parentName": "/Lotus/Powersuits/Brysko/BryskoBaseSuit",
+            "description": "Der Name ist Brysko. Als Fremder in seiner eigenen Stadt. Er h\u00e4lt sich in den Schatten von Fornax auf, den R\u00fccken gedeckt nur durch seinen Hut, seine Waffe und seinen Jagdhund. Bereit, beim ersten Anzeichen von \u00c4rger das Blatt Deadman's Hand auszuteilen.",
+            "health": 675,
+            "shield": 200,
+            "armor": 600,
+            "stamina": 3,
+            "power": 175,
+            "codexSecret": false,
+            "masteryReq": 0,
+            "sprintSpeed": 1.1,
+            "passiveDescription": "KERN-BERGER: \u00dcbernimm die Kontrolle \u00fcber Laika, wenn du t\u00f6dlichen Schaden erleidest, um die Sentient-Kerne einzusammeln, die zur Wiederbelebung von Brysko ben\u00f6tigt werden.",
+            "exalted": [
+                "/Lotus/Powersuits/Brysko/BryskoRevolver",
+                "/Lotus/Powersuits/Brysko/Hound/BryskoHoundSuit"
+            ],
+            "abilities": [
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoCardsAbility",
+                    "abilityName": "Deadman's Hand",
+                    "description": "Feuere eine Salve kinetischer Portau-Karten ab, die nahen Gegnern hohen <DT_ELECTRICITY_COLOR>Elektrizit\u00e4tsschaden zuf\u00fcgen und ihnen einen Statuseffekt verpassen."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundAbility",
+                    "abilityName": "Treiben",
+                    "description": "Befehlige Bryskos treue Jagdh\u00fcndin Laika, Feinde in der N\u00e4he zusammenzutreiben und sie langsam heranzuziehen. Der Schaden an einem gefangenen Feind verteilt sich auf alle Betroffenen."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoGritAbility",
+                    "abilityName": "Blut-Gambit",
+                    "description": "Beende den Kampf um jeden Preis. Bei aktivem Blut-Gambit ist der direkte Schaden reduziert und der Rest wird als <DT_SLASH_COLOR>Schnitt-Statuseffekt \u00fcber Zeit angewendet. F\u00e4higkeisangriffe erhalten Lebensraub und einen gro\u00dfen Mehrfachschuss-Bonus. Kills haben die Chance den <DT_SLASH_COLOR>Schnitt-Statuseffekt zu entfernen."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoRevolverAbility",
+                    "abilityName": "Corecracker",
+                    "description": "Schwinge Corecracker, Bryskos vernichtenden Erhabenen Revolver. T\u00f6dliche Sch\u00fcsse erzeugen eine \u00dcbersph\u00e4re, die nahe Gegner mit pr\u00e4zisen Sch\u00fcssen, die <DT_SENTIENT_COLOR>Tau-Schaden und -Statuseffekte verursachen, ins Visier nimmt."
                 }
             ],
             "productCategory": "Suits"

@@ -1663,7 +1663,45 @@
                 {
                     "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
                     "abilityName": "Progression Furieuse",
-                    "description": "(APPUYER) Kullervo charge une Attaque Lourde puis se t\u00e9l\u00e9porte vers sa cible et frappe. Sa concentration remplie de rage augmente temporairement ses chances de Coup Critique en M\u00eal\u00e9e.\r\n(MAINTENIR) T\u00e9l\u00e9portez-vous \u00e0 n'importe quel endroit marqu\u00e9."
+                    "description": "(APPUYER) Kullervo charge une Attaque Lourde puis se t\u00e9l\u00e9porte vers sa cible et frappe. Sa concentration remplie de rage augmente temporairement ses chances de Coup Critique en M\u00eal\u00e9e.\r\n(MAINTENIR) T\u00e9l\u00e9portez-vous \u00e0 n'importe quel endroit marqu\u00e9. T\u00e9l\u00e9portez-vous pr\u00e8s d'un ennemi pour lancer une Attaque Lourde."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxBladesAbility",
+                    "abilityName": "R\u00e9compense",
+                    "description": "Kullervo s'entoure de dagues. Chaque dague qui frappe un ennemi restaure sa Sant\u00e9, mais chaque dague qui manque un ennemi frappe Kullervo, lui infligeant un peu de D\u00e9g\u00e2ts. Lorsque Kullervo a sa Sant\u00e9 au max, il re\u00e7oit une Garde Renforc\u00e9e des ennemis frapp\u00e9s."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxLinkAbility",
+                    "abilityName": "Mal\u00e9diction Collective",
+                    "description": "Kullervo envoie une mal\u00e9diction qui lie les ennemis. Lorsqu'un ennemi maudit subit des D\u00e9g\u00e2ts, tous les autres ennemis maudits subissent \u00e9galement une partie de ces D\u00e9g\u00e2ts."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxFieldAbility",
+                    "abilityName": "Temp\u00eate d'Ukko",
+                    "description": "Le N\u00e9ant r\u00e9pond \u00e0 l'invocation de Kullervo par une temp\u00eate de dagues qui pleuvent sur ses ennemis."
+                }
+            ],
+            "productCategory": "Suits"
+        },
+        {
+            "uniqueName": "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
+            "name": "Kullervo Prime",
+            "parentName": "/Lotus/Powersuits/PaxDuviricus/PaxDuviricusBaseSuit",
+            "description": "La promesse dor\u00e9e des origines de Kullervo fut cruellement an\u00e9antie par son destin tragique. Rendez-lui sa dignit\u00e9 et guidez-le vers un avenir meilleur.",
+            "health": 1005,
+            "shield": 0,
+            "armor": 625,
+            "stamina": 3,
+            "power": 200,
+            "codexSecret": false,
+            "masteryReq": 0,
+            "sprintSpeed": 1.1,
+            "passiveDescription": "Kullervo b\u00e9n\u00e9ficie de +|EFFICIENCY|% d'Efficacit\u00e9 d'Attaque Lourde et de +|WINDUP|% de Vitesse d'\u00c9lan d'Attaque Lourde sur toutes les armes de M\u00eal\u00e9e.",
+            "abilities": [
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
+                    "abilityName": "Progression Furieuse",
+                    "description": "(APPUYER) Kullervo charge une Attaque Lourde puis se t\u00e9l\u00e9porte vers sa cible et frappe. Sa concentration remplie de rage augmente temporairement ses chances de Coup Critique en M\u00eal\u00e9e.\r\n(MAINTENIR) T\u00e9l\u00e9portez-vous \u00e0 n'importe quel endroit marqu\u00e9. T\u00e9l\u00e9portez-vous pr\u00e8s d'un ennemi pour lancer une Attaque Lourde."
                 },
                 {
                     "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxBladesAbility",
@@ -2438,7 +2476,7 @@
             "power": 215,
             "codexSecret": false,
             "masteryReq": 0,
-            "longDescription": "Archive Warframe \u2013 Extrait de d\u00e9briefing:\r\n\r\nNous \u00e9tions sangl\u00e9s \u00e0 nos si\u00e8ges, crans de s\u00fbret\u00e9 de nos armes lev\u00e9s, attendant le choc. Attendant la mort. \u00c0 travers mon hublot crasseux, je voyais les \u00e9toiles parmi les contours des autres vaisseaux fragment\u00e9s faisant la queue pour le Rail Solaire. Bient\u00f4t celui-ci nous agripperait par une force incompr\u00e9hensible et nous projetterait \u00e0 travers le N\u00e9ant, droit dans la gueule de notre ennemi.\r\n\r\nJe regardais les vaisseaux se tordre et dispara\u00eetre les uns apr\u00e8s les autres. Chacun bourr\u00e9 de soldats Zero-Tech respirant un air vici\u00e9, serrant leurs fusils \u00e0 percussion \u00e0 s'en blanchir les phalanges. Chacun rempli du d\u00e9sespoir li\u00e9 \u00e0 son extinction imminente. Notre vaisseau serait le dernier \u00e0 sauter le pas. Il transportait un chargement sp\u00e9cial.\r\n\r\nIl \u00e9tait quasiment vide. Juste dix hommes, comme moi, sangl\u00e9s dans les meilleures combinaisons Zero-Tech et \u00e9quip\u00e9s des meilleures armes que l'Empire pouvait produire... et '\u00e7a'. '\u00c7a' se tenait dans l'all\u00e9e centrale, une forme m\u00e9tallique svelte et sans yeux. Un Tenno dans sa Warframe. Vaguement humain, vaguement f\u00e9minin. \u00c9tait-ce une armure ou un genre de carapace ornement\u00e9e pour le monstre qui vivait \u00e0 l'int\u00e9rieur? J'\u00e9tais crisp\u00e9 sur mon harnais alors que le vaisseau faisait une embard\u00e9e lors de sa proc\u00e9dure d'approche finale, mais je pouvais voir le Tenno se tenant l\u00e0, librement. Solennel et brillant d'un \u00e9clat dor\u00e9, insensible \u00e0 la force d'inertie.\r\n\r\nJ'avais \u00e9t\u00e9, jusqu'alors, sceptique quant \u00e0 l'existence des Tennos. Ils \u00e9taient des fant\u00f4mes, de la propagande, les victimes d\u00e9viantes de l'\u00e8re du N\u00e9ant. Ils ne pouvaient pas \u00eatre r\u00e9els. Et pourtant c'\u00e9tait l\u00e0, en chair et en os.. L'Empire, dans son d\u00e9sespoir, allait l\u00e2cher ces d\u00e9mons et esp\u00e9rer au mieux. De qui devions-nous avoir le plus peur, de l'ennemi ou de ce monstre? Nos crans de s\u00fbret\u00e9 \u00e9taient lev\u00e9s, pouvions-nous faire confiance \u00e0 cette chose? Puis plus rien n'eut d'importance. Le choc survint \u2013 et nos hublots devinrent aveuglants. Quand nous p\u00fbmes voir \u00e0 nouveau, notre vaisseau \u00e9tait ailleurs, disloqu\u00e9, d\u00e9truit en un instant.\r\n\r\nMes poumons se vid\u00e8rent et mes yeux se remplirent de mort. Des d\u00e9bris de vaisseau scintillaient comme une neige nocturne. Par-devers nous une \u00e9toile bleue inconnue luisait d'une lueur sombre et insoutenable. Les innombrables vaisseaux serpentins de l'ennemi, articul\u00e9s et annel\u00e9s de disques luisants, ondulaient et irradiaient de leurs faisceaux thermiques les soldats qui comme moi avaient surv\u00e9cu. C'est l\u00e0 que je suis mort. Un rayon me fr\u00f4la, balayant mon flanc droit et portant mon sang \u00e0 \u00e9bullition. Ma vision s'estompa et je n'entendis plus qu'un bourdonnement sourd. Je pouvais sentir le c\u00f4t\u00e9 de mon visage s'engourdir et ruisseler de sang.\r\n\r\nJ'\u00e9tais dans un r\u00eave \u00e9veill\u00e9. Je vis une tache claire zigzaguant vers moi. Je sentis les attaches m\u00e9talliques de ma tenue m'attirer dans sa direction. J'arrivai \u00e0 sa port\u00e9e \u2013 une b\u00eate \u00e9tincelante, un panache d'ailes dor\u00e9es s'\u00e9levant et se d\u00e9ployant derri\u00e8re elle. Un ange. Qui m'arracha \u00e0 la mort. Je pouvais sentir mes poumons se remplir d'air tandis que '\u00e7a' m'enveloppait de ses ailes. Son bouclier scintilla, miroitant d'une lueur bleut\u00e9e sous la pression des rayons ennemis. Je sentis une soudaine pouss\u00e9e d'acc\u00e9l\u00e9ration. Je fermai les yeux et m'y agrippai comme un enfant \u00e0 sa m\u00e8re.\r\n\r\nJe m'\u00e9veillai sur le sol, une douleur cuisante parcourant la chair br\u00fbl\u00e9e de mon visage et de mon flanc. '\u00c7a' se tenait au-dessus de moi, sans ailes. J'entendis les \u00e9chos d'armes r\u00e9sonnant au fond du couloir. Peut-\u00eatre que la mission serait sauv\u00e9e, mais je mourrais et lui fis donc signe de partir. Je sentis qu'on me mettait de force un pistolet dans la main tandis qu'on me hissait sur mes jambes. L'ange m'avait sauv\u00e9, arrach\u00e9 aux enfers, mais elle n'aurait pas piti\u00e9 de moi. Je devais mourir debout, \u00e0 ses c\u00f4t\u00e9s. Je tournai mon c\u00f4t\u00e9 valide vers la fusillade et levai l'arme. '\u00c7a' acquies\u00e7a, ses mains de m\u00e9tal tendues pulsant et fa\u00e7onnant l'\u00e9nergie selon des formes anciennes tandis qu'une aura bleue miroitait autour de moi, puis '\u00e7a' se tourna, d\u00e9gainant sa lame, et ensemble nous fon\u00e7\u00e2mes t\u00eate baiss\u00e9e droit dans le tourbillon de feu et de mort qui nous attendait.",
+            "longDescription": "Archive Warframe \u2013 Extrait de d\u00e9briefing:\r\n\r\nNous \u00e9tions sangl\u00e9s \u00e0 nos si\u00e8ges, crans de s\u00fbret\u00e9 de nos armes lev\u00e9s, attendant le choc. Attendant la mort. \u00c0 travers mon hublot crasseux, je voyais les \u00e9toiles parmi les contours des autres vaisseaux fragment\u00e9s faisant la queue pour le Rail Solaire. Bient\u00f4t celui-ci nous agripperait par une force incompr\u00e9hensible et nous projetterait \u00e0 travers le N\u00e9ant, droit dans la gueule de notre ennemi.\r\n\r\nJe regardais les vaisseaux se tordre et dispara\u00eetre les uns apr\u00e8s les autres. Chacun bourr\u00e9 de soldats Zero-Tech respirant un air vici\u00e9, serrant leurs fusils \u00e0 percussion \u00e0 s'en blanchir les phalanges. Chacun rempli du d\u00e9sespoir li\u00e9 \u00e0 son extinction imminente. Notre vaisseau serait le dernier \u00e0 sauter le pas. Il transportait un chargement sp\u00e9cial.\r\n\r\nIl \u00e9tait quasiment vide. Juste dix hommes, comme moi, sangl\u00e9s dans les meilleures combinaisons Zero-Tech et \u00e9quip\u00e9s des meilleures armes que l'Empire pouvait produire... et '\u00e7a'. '\u00c7a' se tenait dans l'all\u00e9e centrale, une forme m\u00e9tallique svelte et sans yeux. Un Tenno dans sa Warframe. Vaguement humain, vaguement f\u00e9minin. \u00c9tait-ce une armure ou un genre de carapace ornement\u00e9e pour le monstre qui vivait \u00e0 l'int\u00e9rieur? J'\u00e9tais crisp\u00e9 sur mon harnais alors que le vaisseau faisait une embard\u00e9e lors de sa proc\u00e9dure d'approche finale, mais je pouvais voir le Tenno se tenant l\u00e0, librement. Solennel et brillant d'un \u00e9clat dor\u00e9, insensible \u00e0 la force d'inertie.\r\n\r\nJ'avais \u00e9t\u00e9, jusqu'alors, sceptique quant \u00e0 l'existence des Tennos. Ils \u00e9taient des fant\u00f4mes, de la propagande, les victimes d\u00e9viantes de l'\u00e8re du N\u00e9ant. Ils ne pouvaient pas \u00eatre r\u00e9els. Et pourtant c'\u00e9tait l\u00e0, en chair et en os. L'Empire, dans son d\u00e9sespoir, allait l\u00e2cher ces d\u00e9mons et esp\u00e9rer au mieux. De qui devions-nous avoir le plus peur, de l'ennemi ou de ce monstre? Nos crans de s\u00fbret\u00e9 \u00e9taient lev\u00e9s, pouvions-nous faire confiance \u00e0 cette chose? Puis plus rien n'eut d'importance. Le choc survint \u2013 et nos hublots devinrent aveuglants. Quand nous p\u00fbmes voir \u00e0 nouveau, notre vaisseau \u00e9tait ailleurs, disloqu\u00e9, d\u00e9truit en un instant.\r\n\r\nMes poumons se vid\u00e8rent et mes yeux se remplirent de mort. Des d\u00e9bris de vaisseau scintillaient comme une neige nocturne. Par-devers nous une \u00e9toile bleue inconnue luisait d'une lueur sombre et insoutenable. Les innombrables vaisseaux serpentins de l'ennemi, articul\u00e9s et annel\u00e9s de disques luisants, ondulaient et irradiaient de leurs faisceaux thermiques les soldats qui comme moi avaient surv\u00e9cu. C'est l\u00e0 que je suis mort. Un rayon me fr\u00f4la, balayant mon flanc droit et portant mon sang \u00e0 \u00e9bullition. Ma vision s'estompa et je n'entendis plus qu'un bourdonnement sourd. Je pouvais sentir le c\u00f4t\u00e9 de mon visage s'engourdir et ruisseler de sang.\r\n\r\nJ'\u00e9tais dans un r\u00eave \u00e9veill\u00e9. Je vis une tache claire zigzaguant vers moi. Je sentis les attaches m\u00e9talliques de ma tenue m'attirer dans sa direction. J'arrivai \u00e0 sa port\u00e9e \u2013 une b\u00eate \u00e9tincelante, un panache d'ailes dor\u00e9es s'\u00e9levant et se d\u00e9ployant derri\u00e8re elle. Un ange. Qui m'arracha \u00e0 la mort. Je pouvais sentir mes poumons se remplir d'air tandis que '\u00e7a' m'enveloppait de ses ailes. Son bouclier scintilla, miroitant d'une lueur bleut\u00e9e sous la pression des rayons ennemis. Je sentis une soudaine pouss\u00e9e d'acc\u00e9l\u00e9ration. Je fermai les yeux et m'y agrippai comme un enfant \u00e0 sa m\u00e8re.\r\n\r\nJe m'\u00e9veillai sur le sol, une douleur cuisante parcourant la chair br\u00fbl\u00e9e de mon visage et de mon flanc. '\u00c7a' se tenait au-dessus de moi, sans ailes. J'entendis les \u00e9chos d'armes r\u00e9sonnant au fond du couloir. Peut-\u00eatre que la mission serait sauv\u00e9e, mais je mourrais et lui fis donc signe de partir. Je sentis qu'on me mettait de force un pistolet dans la main tandis qu'on me hissait sur mes jambes. L'ange m'avait sauv\u00e9, arrach\u00e9 aux enfers, mais elle n'aurait pas piti\u00e9 de moi. Je devais mourir debout, \u00e0 ses c\u00f4t\u00e9s. Je tournai mon c\u00f4t\u00e9 valide vers la fusillade et levai l'arme. '\u00c7a' acquies\u00e7a, ses mains de m\u00e9tal tendues pulsant et fa\u00e7onnant l'\u00e9nergie selon des formes anciennes tandis qu'une aura bleue miroitait autour de moi, puis '\u00e7a' se tourna, d\u00e9gainant sa lame, et ensemble nous fon\u00e7\u00e2mes t\u00eate baiss\u00e9e droit dans le tourbillon de feu et de mort qui nous attendait.",
             "sprintSpeed": 1,
             "passiveDescription": "Les objets \u00e0 proximit\u00e9 gravitent vers Mag pour une collecte facile.",
             "abilities": [
@@ -4269,6 +4307,48 @@
                     "abilityUniqueName": "/Lotus/Powersuits/Choir/Abilities/ChoirEruptAbility",
                     "abilityName": "Gloire C\u00e9leste",
                     "description": "Envolez-vous avec un pouvoir destructeur. Utilisez le Tir Alternatif pour faire \u00e9clater les Jugements, provoquant une explosion de Lumi\u00e8re de Jade. Les ennemis situ\u00e9 dans la zone d'effet du Jugement de la Lumi\u00e8re renforcent l'explosion."
+                }
+            ],
+            "productCategory": "Suits"
+        },
+        {
+            "uniqueName": "/Lotus/Powersuits/Brysko/Brysko",
+            "name": "Brysko",
+            "parentName": "/Lotus/Powersuits/Brysko/BryskoBaseSuit",
+            "description": "Il s'appelle Brysko. \u00c9tranger dans sa propre ville, il vit dans l'ombre de Fornax, avec pour seuls compagnons son chapeau, son arme et son chien. Il est pr\u00eat \u00e0 d\u00e9gainer au moindre signe de danger.",
+            "health": 675,
+            "shield": 200,
+            "armor": 600,
+            "stamina": 3,
+            "power": 175,
+            "codexSecret": false,
+            "masteryReq": 0,
+            "sprintSpeed": 1.1,
+            "passiveDescription": "R\u00c9CUP\u00c9RATION DE NOYAUX: Apr\u00e8s avoir subi des D\u00e9g\u00e2ts mortels, prenez le contr\u00f4le de Laika pour r\u00e9cup\u00e9rer les noyaux Sentients n\u00e9cessaires \u00e0 la r\u00e9animation de Brysko.",
+            "exalted": [
+                "/Lotus/Powersuits/Brysko/BryskoRevolver",
+                "/Lotus/Powersuits/Brysko/Hound/BryskoHoundSuit"
+            ],
+            "abilities": [
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoCardsAbility",
+                    "abilityName": "La main du mort",
+                    "description": "Lancez une vol\u00e9e de cartes de Portau cin\u00e9tiques, infligeant d'importants D\u00e9g\u00e2ts et Effets de Statut <DT_ELECTRICITY_COLOR>\u00c9lectriques aux ennemis proches."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundAbility",
+                    "abilityName": "Encerclement",
+                    "description": "Ordonnez \u00e0 La\u00efka, la fid\u00e8le chienne de Brysko, de rassembler les ennemis proches et de les attirer lentement. Les D\u00e9g\u00e2ts inflig\u00e9s \u00e0 tout ennemi pris au pi\u00e8ge sont r\u00e9partis entre tous les ennemis affect\u00e9s."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoGritAbility",
+                    "abilityName": "Man\u0153uvre Sanglante",
+                    "description": "Terminez le combat \u00e0 tout prix. Avec Man\u0153uvre Sanglante active, les D\u00e9g\u00e2ts initiaux sont r\u00e9duits et le reste est inflig\u00e9 sous forme d'Effet de Statut <DT_SLASH_COLOR>Tranchant sur la dur\u00e9e. Les attaques via Pouvoir b\u00e9n\u00e9ficient d'un Vol de Vie et d'un important bonus au Tir Multiple. Les \u00e9liminations ont une chance de dissiper l'Effet de Statut <DT_SLASH_COLOR>Tranchant. "
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoRevolverAbility",
+                    "abilityName": "Corecracker",
+                    "description": "Brandissez le Corecracker, le revolver Exalt\u00e9 d\u00e9vastateur de Brysko. Les tirs mortels g\u00e9n\u00e8rent une sursph\u00e8re qui cible les ennemis proches avec des tirs de pr\u00e9cision infligeant des D\u00e9g\u00e2ts et un Effet de Statut <DT_SENTIENT_COLOR>Tau."
                 }
             ],
             "productCategory": "Suits"

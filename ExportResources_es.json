@@ -959,10 +959,9 @@
         {
             "uniqueName": "/Lotus/Types/Gameplay/Eidolon/Resources/SentientShards/SentientShardSynthesizedItem",
             "name": "Fragmento Eidolon Sint\u00e9tico",
-            "description": "",
+            "description": "Un fragmento eidolon sintetizado para el estudio del Santuario.",
             "codexSecret": false,
-            "parentName": "/Lotus/Types/Gameplay/Eidolon/Resources/SentientShards/SentientShardBaseItem",
-            "longDescription": "Un fragmento eidolon sintetizado para el estudio del Santuario."
+            "parentName": "/Lotus/Types/Gameplay/Eidolon/Resources/SentientShards/SentientShardBaseItem"
         },
         {
             "uniqueName": "/Lotus/Types/Gameplay/Eidolon/Resources/BirdOfPreyPartItem",
@@ -1115,7 +1114,7 @@
         },
         {
             "uniqueName": "/Lotus/Types/Gameplay/EntratiLab/Resources/EntratiLabMiscItemB",
-            "name": "Bobina Necra",
+            "name": "Necrabobina",
             "description": "Esta matriz experimental transmuta la energ\u00eda del Vac\u00edo en altos voltajes con bajas corrientes.\r\n\r\nUbicaci\u00f3n: Laboratorios de Albrecht (Deimos)",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Gameplay/Duviri/Resource/DuviriBaseResourceItem"
@@ -1564,6 +1563,167 @@
             "uniqueName": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceUncommonItem",
             "name": "Laudavi",
             "description": "Otorgado a los soldados durante la Antigua Guerra por distinci\u00f3n en batalla.\r\n\r\nUbicaci\u00f3n: Se obtiene de cajas y enemigos en misiones de La Rebeli\u00f3n de Perita (Oscuridad Refractaria).",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagAce",
+            "name": "Carta As de la Alianza de Fornax",
+            "description": "El As de Lunas. Los miembros de la Alianza de Fornax mostrar\u00e1n una carta de Portau con su marca para demostrar que son dignos de confianza. Intercambia con Garvon para ganar reputaci\u00f3n con la Alianza de Fornax.\r\n\r\nUbicaci\u00f3n: Tau (Fornax)",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase",
+            "name": "",
+            "description": "",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/SyndicateDogTags/AutoSharedDogTag"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJack",
+            "name": "Carta Jota de la Alianza de de Fornax",
+            "description": "Los miembros de la Alianza de Fornax mostrar\u00e1n una carta de Portau con su marca para demostrar que son dignos de confianza. Intercambia con Garvon para ganar reputaci\u00f3n con la Alianza de Fornax.\r\n\r\nLas primeras cartas de Portau fueron saqueadas por los Dax y desfiguradas, una tradici\u00f3n que contin\u00faa hasta el d\u00eda de hoy. El ejecutor Tormis, el primer pionero orokin en entrar a Tau, est\u00e1 representado como la Jota. \r\n\r\nUbicaci\u00f3n: Tau (Fornax)",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJoker",
+            "name": "Carta Comod\u00edn de la Alianza de Fornax",
+            "description": "Los miembros de la Alianza de Fornax mostrar\u00e1n una carta de Portau con su marca para demostrar que son dignos de confianza. Intercambia con Garvon para ganar reputaci\u00f3n con la Alianza de Fornax.\r\n\r\nEl ejecutor Ballas, conocido por su lealtad inconsistente, es representado como el comod\u00edn, con el rostro desfigurado en se\u00f1al de desprecio.\r\n\r\nUbicaci\u00f3n: Tau (Fornax)",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagKing",
+            "name": "Carta Rey de la Alianza de Fornax",
+            "description": "Los miembros de la Alianza de Fornax mostrar\u00e1n una carta de Portau con su marca para demostrar que son dignos de confianza. Intercambia con Garvon para ganar reputaci\u00f3n con la Alianza de Fornax.\r\n\r\nEsta carta muestra al ejecutor Tuvul, patr\u00f3n del desafortunado programa de la Zariman, representado como el rey. \r\n\r\nUbicaci\u00f3n: Tau (Fornax)",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagQueen",
+            "name": "Carta Reina de la Alianza de Fornax",
+            "description": "Los miembros de la Alianza de Fornax mostrar\u00e1n una carta de Portau con su marca para demostrar que son dignos de confianza. Intercambia con Garvon para ganar reputaci\u00f3n con la Alianza de Fornax.\r\n\r\nLa ejecutora Nitokh, que aspiraba a gobernar Tau como si fuera suya, aparece aqu\u00ed como la reina, pero su rostro fue borrado hace mucho tiempo. \r\n\r\nUbicaci\u00f3n: Tau (Fornax)",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+            "name": "Destilado quim\u00e9rico",
+            "description": "Un compuesto raro y codiciado que promueve el crecimiento de las conexiones neuronales conscientes, aumentando la profundidad del pensamiento y la voluntad individual.\r\n\r\nSe obtiene mediante recompensas y misiones en Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
+            "name": "Fichas",
+            "description": "Las fichas son la forma de pago m\u00e1s aceptada en Fornax, lo que demuestra que el Sal\u00f3n de la \u00daltima Flor domina el mercado del comercio.\r\n\r\nUbicaciones: Misiones y contratos de Fornax",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+            "name": "N\u00facleo de ahogado por la colmena",
+            "description": "Todo lo que queda de un consciente que se perdi\u00f3 en la lluvia negra. Visualmente similar a un n\u00facleo consciente normal, pero mostrando signos de corrupci\u00f3n por la lluvia negra.\r\n\r\nObtenido de recompensas y misiones en Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+            "name": "Fluido hidr\u00e1ulico",
+            "description": "Esencial para la salud del vehiculista, este l\u00edquido suave es muy apreciado entre los habitantes del Deshuesadero. Se puede obtener de donantes voluntarios o recuperar de los restos de los ca\u00eddos.\r\n\r\nSe adquiere mediante contratos y misiones en Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+            "name": "Signo \u00daltima Flor",
+            "description": "Un objeto distintivo ornamental emitido por el Sal\u00f3n de la \u00daltima Flor para conmemorar victorias legendarias o actuaciones excepcionales. Muy codiciados por la \u00e9lite del casino.\r\n\r\nSe obtiene en contratos y misiones de Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+            "name": "Vitalizador consciente",
+            "description": "La fuente de vitalidad perfecta para el consciente en movimiento. Recarga las c\u00e9lulas de energ\u00eda agotadas. Se puede adaptar f\u00e1cilmente para usarlo como fuente de energ\u00eda en otros proyectos.\r\n\r\nSe obtiene en contratos y misiones en Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+            "name": "Amniotika universal",
+            "description": "Utilizada tanto en la gestaci\u00f3n de entidades a escala Hunhullus como en la producci\u00f3n de Neolistas, este fluido sustenta y potencia las formas de vida consciente en desarrollo.\r\n\r\nSe obtiene en contratos y misiones de Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionA",
+            "name": "Cole\u00f3ptero Lashalus",
+            "description": "Estos escarabajos polinizadores, que antes abundaban en los oasis que rodeaban a los siembramundos de Perita, pr\u00e1cticamente han desaparecido.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionB",
+            "name": "Devorador copr\u00f3fago",
+            "description": "Estos insectos fragantes desempe\u00f1an un papel necesario, aunque repugnante, en el ecosistema de Perita.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+            "name": "Cole\u00f3ptero Lashalus",
+            "description": "Estos escarabajos polinizadores, que antes abundaban en los oasis que rodeaban a los siembramundos de Perita, pr\u00e1cticamente han desaparecido.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/1999Wf/Resources/HexSyndicateDogTag",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionC",
+            "name": "Blatodeo escurridizo",
+            "description": "Como animales que buscan alimento y par\u00e1sitos oportunistas, estas plagas pueden sobrevivir incluso en las peores condiciones de Perita. ",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionD",
+            "name": "Mantodea Imperatrix",
+            "description": "Bellos pero letales, estos monarcas del oasis utilizan sus patas delanteras rapaces para destripar a sus presas y devorarlas vivas. ",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionE",
+            "name": "Zanjador Apexis ",
+            "description": "Un insecto depredador con una inquietante propensi\u00f3n a cortar y excavar bajo la piel de su v\u00edctima. ",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionF",
+            "name": "Vespidae Lashalus",
+            "description": "Si bien son territoriales y depredadores de la mayor\u00eda de las especies, estos insectos agresivos mantienen una relaci\u00f3n simbi\u00f3tica con los polinizadores de Perita.  ",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionBase",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceRare",
+            "name": "Inductor anarca",
+            "description": "Filtros de energ\u00eda potentes, aunque rudimentarios, usados en la tecnolog\u00eda Dazana, de fabricaci\u00f3n casera.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+            "name": "Lashali destilado",
+            "description": "Sedimento rico en nutrientes procedente de Perita disuelto en una soluci\u00f3n concentrada.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
         },
@@ -3950,6 +4110,216 @@
             "excludeFromCodex": true
         },
         {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirCollapsedUnderground",
+            "name": "Cita con Amir en el subterr\u00e1neo colapsado",
+            "description": "Revive el recuerdo de una cita con Amir.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirLavoPlayplace",
+            "name": "Cita con Amir en el \u00e1rea de juegos",
+            "description": "Revive el recuerdo de una cita con Amir.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirOrbitArcade",
+            "name": "Cita con Amir en el Arcade Orbit",
+            "description": "Revive el recuerdo de una cita con Amir.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirSummerTenements",
+            "name": "Cita con Amir en la terraza en verano",
+            "description": "Revive el recuerdo de una cita con Amir.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAmirTechTitans",
+            "name": "Cita con Amir en la tienda Tech Titan",
+            "description": "Revive el recuerdo de una cita con Amir.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiFallOldTown",
+            "name": "Cita con Aoi en oto\u00f1o",
+            "description": "Revive el recuerdo de una cita con Aoi.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiOrbitArcade",
+            "name": "Cita con Aoi en el Arcade Orbit",
+            "description": "Revive el recuerdo de una cita con Aoi.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiSummerTerrace",
+            "name": "Cita con Aoi en la terraza en verano",
+            "description": "Revive el recuerdo de una cita con Aoi.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiWinterHollvanianIntersection",
+            "name": "Cita con Aoi en invierno",
+            "description": "Revive el recuerdo de una cita con Aoi.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateAoiWinterSolsticeSquare",
+            "name": "Cita con Aoi en la Plaza del Solsticio",
+            "description": "Revive el recuerdo de una cita con Aoi.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurHollvanianIntersection",
+            "name": "Cita con Arthur en invierno",
+            "description": "Revive el recuerdo de una cita con Arthur.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurHollvanianTenements",
+            "name": "Cita con Arthur en las viviendas en verano",
+            "description": "Revive el recuerdo de una cita con Arthur.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurHollvanianTerrace",
+            "name": "Cita con Arthur en la terraza en verano",
+            "description": "Revive el recuerdo de una cita con Arthur.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurOrbitArcade",
+            "name": "Cita con Arthur en el Arcade Orbit",
+            "description": "Revive el recuerdo de una cita con Arthur.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateArthurRoundtable",
+            "name": "Cita con Arthur en la Mesa Redonda",
+            "description": "Revive el recuerdo de una cita con Arthur.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorFallOldTown",
+            "name": "Cita con Eleanor en oto\u00f1o",
+            "description": "Revive el recuerdo de una cita con Eleanor.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorLavoPlayplace",
+            "name": "Cita con Eleanor en el \u00e1rea de juegos",
+            "description": "Revive el recuerdo de una cita con Eleanor.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorPLZG",
+            "name": "Cita con Eleanor en el jard\u00edn zool\u00f3gico",
+            "description": "Revive el recuerdo de una cita con Eleanor.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorRoundtable",
+            "name": "Cita con Eleanor en la Mesa Redonda",
+            "description": "Revive el recuerdo de una cita con Eleanor.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateEleanorSummerTerrace",
+            "name": "Cita con Eleanor en la terraza en verano",
+            "description": "Revive el recuerdo de una cita con Eleanor.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieCollapsedUnderground",
+            "name": "Cita con Lettie en el subterr\u00e1neo colapsado",
+            "description": "Revive el recuerdo de una cita con Lettie.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieHollvaniaZoo",
+            "name": "Cita con Lettie en el jard\u00edn zool\u00f3gico",
+            "description": "Revive el recuerdo de una cita con Lettie.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieSolsticeSquare",
+            "name": "Cita con Lettie en la Plaza del Solsticio",
+            "description": "Revive el recuerdo de una cita con Lettie.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieSubwayJunction",
+            "name": "Cita con Lettie en el cruce de metro",
+            "description": "Revive el recuerdo de una cita con Lettie.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateLettieTenementsinSummer",
+            "name": "Cita con Lettie en las viviendas en verano",
+            "description": "Revive el recuerdo de una cita con Lettie.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyCentralMallSubway",
+            "name": "Cita con Quincy en el metro del centro comercial",
+            "description": "Revive el recuerdo de una cita con Quincy.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyHistoricFallQuarter",
+            "name": "Cita con Quincy en oto\u00f1o",
+            "description": "Revive el recuerdo de una cita con Quincy.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyHistoricSpringQuarter",
+            "name": "Cita con Quincy en primavera",
+            "description": "Revive el recuerdo de una cita con Quincy.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincyRoundtable",
+            "name": "Cita con Quincy en la Mesa Redonda",
+            "description": "Revive el recuerdo de una cita con Quincy.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/MiscItems/CapturaDates/Hex/PhotoboothTileDateQuincySummerTerrace",
+            "name": "Cita con Quincy en la terraza en verano",
+            "description": "Revive el recuerdo de una cita con Quincy.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Melee/AckAndBruntIncarnonUnlocker",
             "name": "Ack & Brunt G\u00e9nesis Incarnon",
             "description": "Despierta la capacidad de esta arma para lanzar un hacha espectral durante ataques a\u00e9reos y deslizantes en su forma Incarnon.",
@@ -4584,7 +4954,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/FormaUmbra",
             "name": "Forma Umbra",
-            "description": "Forma que puede aplicar la polaridad UMBRA.\r\n\r\nEste componente alteraformas es fundamental para la construcci\u00f3n orokin. Te permite cambiar la polaridad de una ranura de mod en un warframe o arma cuerpo a cuerpo a polaridad UMBRA y despu\u00e9s restablece su afinidad a estado sin rango. Solamente se puede utilizar en warframes y armas de nivel m\u00e1ximo.",
+            "description": "Esta Forma convierte una ranura de mod a polaridad UMBRA en warframes, armas secundarias o armas cuerpo a cuerpo de rango m\u00e1ximo. Al hacerlo, la afinidad se restablecer\u00e1 a Sin rango.\r\n\r\nEste componente de alteraci\u00f3n de forma es fundamental para la construcci\u00f3n orokin.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/Forma"
         },
@@ -4626,7 +4996,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/InfestedAladCoordinate",
             "name": "Coordenadas de Alad V Mutal\u00edtico",
-            "description": "Estas coordenadas pueden usarse para localizar a Alad V mutal\u00edtico.\r\n\r\nUbicaci\u00f3n: Recompensas de Invasi\u00f3n de brotes de infestados, Hyf y Terrorem (Deimos), y en alijos de recursos encontrados en Naeglar (Eris) y en Formido (Deimos)",
+            "description": "Estas coordenadas pueden usarse para localizar a Alad V mutal\u00edtico.\r\n\r\nUbicaci\u00f3n: Recompensas de Invasi\u00f3n de brotes de infestados, Hyf y Terrorem (Deimos), y en alijos de recursos encontrados en Naeglar (Eris Mortem) y en Formido (Deimos)",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
         },
@@ -4770,7 +5140,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/Nanospores",
             "name": "Nanoesporas",
-            "description": "Tumor fibroso de tecnocita. Manejar el tejido infestado con precauci\u00f3n.\r\n\r\nUbicaci\u00f3n: Saturno, Neptuno, Eris y Deimos",
+            "description": "Tumor fibroso de tecnocita. Manejar el tejido infestado con precauci\u00f3n.\r\n\r\nUbicaci\u00f3n: Saturno, Neptuno, Eris Mortem y Deimos",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
         },
@@ -4798,7 +5168,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/Neurode",
             "name": "Neurodos",
-            "description": "Sensor org\u00e1nico biotecnol\u00f3gico cosechado de entidades infestadas.\r\n\r\nUbicaci\u00f3n: Tierra, Lua, Eris y Deimos",
+            "description": "Sensor org\u00e1nico biotecnol\u00f3gico cosechado de entidades infestadas.\r\n\r\nUbicaci\u00f3n: Tierra, Lua, Eris Mortem y Deimos",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
         },
@@ -4983,7 +5353,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/OxiumAlloy",
             "name": "Oxium",
-            "description": "El oxium es una rara aleaci\u00f3n de origen orokin m\u00e1s ligera que el aire, usada en cierta rob\u00f3tica del Corpus.\r\n\r\nUbicaci\u00f3n: Venus, J\u00fapiter, Marte, Neptuno, Plut\u00f3n, Eris, Europa y Lua.",
+            "description": "El oxium es una rara aleaci\u00f3n de origen orokin m\u00e1s ligera que el aire, usada en cierta rob\u00f3tica del Corpus.\r\n\r\nUbicaci\u00f3n: Venus, J\u00fapiter, Marte, Neptuno, Plut\u00f3n, Eris Mortem, Europa y Lua.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
         },
@@ -5064,35 +5434,35 @@
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateLyonHarrowRedVeilTemple",
             "name": "Cita con Lyon en el templo",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Lyon.",
             "codexSecret": true,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateLyonLuasPrey",
             "name": "Cita con Lyon en el Circulus de Lua",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Lyon.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateLyonUmbraShrine",
             "name": "Cita con Lyon en el patio de Umbra",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Lyon.",
             "codexSecret": true,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateLyonWraithQuestVallaGlariosArena",
             "name": "Cita con Lyon en el Fr\u00edo aqu\u00ed abajo",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Lyon.",
             "codexSecret": true,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateLyonZarParkHub",
             "name": "Cita con Lyon en el Chrysalith",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Lyon.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
@@ -5106,63 +5476,63 @@
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateMarieCetusTown",
             "name": "Cita con Marie en Cetus",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Marie.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateMarieDrifterCamp",
             "name": "Cita con Marie en el Campamento del Viajero",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Marie.",
             "codexSecret": true,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateMarieDuviriIsleSignatureAmphitheatre",
             "name": "Cita con Marie en el anfiteatro",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Marie.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateMarieVentKids",
             "name": "Cita con Marie en la Casa Club de los Ventkids",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Marie.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateRoatheDerelictHub",
             "name": "Cita con Roathe en las ruinas orokin",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Roathe.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateRoatheDuviriThroneRoom",
             "name": "Cita con Roathe en la sala del trono de Duviri",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Roathe.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateRoatheSentientConTallJunctionOne",
             "name": "Cita con Roathe en la Murex",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Roathe.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateRoatheUmbraChamber",
             "name": "Cita con Roathe en la sala de Contenci\u00f3n de Lua",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Roathe.",
             "codexSecret": true,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileDateRoatheZarParkA",
             "name": "Cita con Roathe en el parque Zariman",
-            "description": "",
+            "description": "Revive el recuerdo de una cita con Roathe.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseDate"
         },
@@ -5747,7 +6117,7 @@
         },
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/PhotoboothTileQuestTauNarmerThroneRoom",
-            "name": "Praghasa Awakened Scene",
+            "name": "Escena del Despertar de Praghasa",
             "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseQuestReqQuest"
@@ -5959,7 +6329,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/Plastids",
             "name": "Pl\u00e1stidos",
-            "description": "Una repugnante masa de tejido de nanites infestado.\r\n\r\nUbicaci\u00f3n: Fobos, Saturno, Urano, Plut\u00f3n y Eris",
+            "description": "Una repugnante masa de tejido de nanites infestado.\r\n\r\nUbicaci\u00f3n: Fobos, Saturno, Urano, Plut\u00f3n y Eris Mortem",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
         },
@@ -6145,7 +6515,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/MiscItems/SyringeComponent",
             "name": "Fragmento de Inyector de antisuero",
-            "description": "Un componente del inyector de antisuero.\r\n\r\nUbicaci\u00f3n: Oestrus en Eris",
+            "description": "Un componente del inyector de antisuero.\r\n\r\nUbicaci\u00f3n: Oestrus en Eris Mortem",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/ResourceItem"
         },
@@ -6583,6 +6953,108 @@
             "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTileBaseQuestReqQuest",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileHubCasino",
+            "name": "Escena del Sal\u00f3n de la \u00daltima Flor",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileHubDocks",
+            "name": "Escena del Colector 90-BF",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileHubJunkyard",
+            "name": "Escena del Antiguo Oxijard\u00edn",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileLandmarkCasino",
+            "name": "Escena de Nueva Caradosi",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileLandmarkDocks",
+            "name": "Escena de Plantux",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileLandmarkJunkyard",
+            "name": "Escena de Locorda",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileObjSpyVaultFiltration",
+            "name": "Escena de la b\u00f3veda de filtraci\u00f3n de Fornax",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileObjSpyVaultIncubation",
+            "name": "Escena de la b\u00f3veda de incubaci\u00f3n de Fornax",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileObjSpyVaultNostalgia",
+            "name": "Escena de la b\u00f3veda de trofeos de Fornax",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauFornax/PhotoboothTileQuestAlbrechtsHideaway",
+            "name": "Escena del Sanctum Novum",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothHMPeritaBoss",
+            "name": "Escena del Cementerio de Pistones",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothHMPeritaCannon",
+            "name": "Escena de Perita posguerra",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothHMPeritaHub",
+            "name": "Escena de Guardianes de las Antiguas Costumbres",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothPeritaHMFlora",
+            "name": "Escena del Oasis de esperanza",
+            "description": "Desbloquea esta escena para usar en el modo de estudio, se accede a trav\u00e9s de la pesta\u00f1a de apariencia de warframe en el arsenal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
             "excludeFromCodex": true
         },
         {
@@ -7134,7 +7606,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/RailjackMiscItems/PustrelsRailjackItem",
             "name": "Pustrels",
-            "description": "Un crecimiento parasitario que a menudo infecta a las unidades Eximus que operan en ambientes infestados.\r\n\r\nUbicaci\u00f3n: Eris",
+            "description": "Un crecimiento parasitario que a menudo infecta a las unidades Eximus que operan en ambientes infestados.\r\n\r\nUbicaci\u00f3n: Eris Mortem",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/RailjackMiscItems/BaseRailjackItem"
         },
@@ -7198,7 +7670,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/Research/BioFragment",
             "name": "Muestra mut\u00e1gena",
-            "description": "Estas muestras podr\u00edan ampliar nuestro conocimiento sobre la investigaci\u00f3n biol\u00f3gica.\r\n\r\nUbicaciones: Eris y Deimos.",
+            "description": "Estas muestras podr\u00edan ampliar nuestro conocimiento sobre la investigaci\u00f3n biol\u00f3gica.\r\n\r\nUbicaciones: Eris Mortem y Deimos",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/Research/SampleBase"
         },
@@ -7212,7 +7684,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/Research/ChemFragment",
             "name": "Ampolla de Detonite",
-            "description": "Investigar los rastros de detonite en el interior podr\u00eda avanzar nuestra tecnolog\u00eda de armas.\r\n\r\nUbicaciones: Venus, Tierra, Lua, Ceres, Saturno, Sedna, y la Fortaleza de Kuva.",
+            "description": "Investigar los rastros de detonite en el interior podr\u00eda avanzar nuestra tecnolog\u00eda de armas.\r\n\r\nUbicaciones: Venus, Tierra, Lua, Ceres, Saturno, Sedna, y la Fortaleza de Kuva",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/Research/SampleBase"
         },
@@ -7240,7 +7712,7 @@
         {
             "uniqueName": "/Lotus/Types/Items/Research/EnergyFragment",
             "name": "Muestra de Fieldron",
-            "description": "Este fieldron destruido podr\u00eda promover la investigaci\u00f3n en campos de contenci\u00f3n sobrecalentados.\r\n\r\nUbicaciones: Venus, Marte, J\u00fapiter, Europa, Neptuno, y Pluto.",
+            "description": "Este fieldron destruido podr\u00eda promover la investigaci\u00f3n en campos de contenci\u00f3n sobrecalentados.\r\n\r\nUbicaciones: Venus, Marte, J\u00fapiter, Europa, Neptuno, y Plut\u00f3n",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/Research/SampleBase"
         },
@@ -7834,6 +8306,34 @@
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxGoblet",
+            "name": "Copa para beber de vidrio",
+            "description": "Beber era una parte esencial de la cultura orokin. Este ejemplar est\u00e1 libre del Kuva que se consum\u00eda en \u00e9l con frecuencia.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabBooksA",
+            "name": "Pila de tomos (horizontal)",
+            "description": "Una colecci\u00f3n poco organizada de tomos arcanos, ideales para exhibir en una estanter\u00eda. En ausencia de Albrecht, Loid continu\u00f3 con su preferencia compartida por los libros impresos sobre los documentos m\u00e1s esot\u00e9ricos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabBooksB",
+            "name": "Pila de tomos (vertical)",
+            "description": "Una precaria pila de tomos arcanos a la espera de ser clasificados. Albrecht valoraba los textos antiguos por considerarlos m\u00e1s seguros que los ayatanes contempor\u00e1neos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabBooksC",
+            "name": "Tomo \u00fanico",
+            "description": "Un tomo \u00fanico, para cuando no quieres parecer demasiado culto.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabChairA",
             "name": "Silla de estudio Entrati",
             "description": "Una silla dorada tapizada con la m\u00e1s fina seda. El lugar perfecto para sentarse y contemplar el universo y m\u00e1s all\u00e1.",
@@ -7922,12 +8422,40 @@
             "excludeFromCodex": true
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabNecracoil",
+            "name": "Necrabobina dom\u00e9stica",
+            "description": "Una necrabobina recuperada del laboratorio de Entrati para uso dom\u00e9stico.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabOttoman",
             "name": "Otomana Entrati",
             "description": "Rel\u00e1jate, como debe haberlo hecho Albrecht Entrati, en esta otomana atemporal.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
             "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabProtoRoomBookF",
+            "name": "Tomo antiguo abierto",
+            "description": "Un tomo dualista, uno de los muchos que Albrecht trajo consigo de la vieja H\u00f6llvania, abierto en una de las secciones m\u00e1s prof\u00e9ticas.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabProtoRoomBookK",
+            "name": "Tomo arcano",
+            "description": "Un libro con una portada intrincada que sugiere los misterios del cosmos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabProtoRoomPictureB",
+            "name": "Retrato inquietante",
+            "description": "La intenci\u00f3n del artista al crear este inquietante retrato se ha perdido en la bruma del tiempo. ",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabStool",
@@ -7941,6 +8469,27 @@
             "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxLabVesselEyeDeco",
             "name": "V\u00edtreo observador",
             "description": "Un ojo vigilante para el orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxNapkin",
+            "name": "Manteler\u00eda orokin",
+            "description": "Los orokin elevaron la gastronom\u00eda a la categor\u00eda de arte; incluso sus manteles estaban adornados con bordados de oro.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxPot",
+            "name": "Olla de cocina",
+            "description": "Si bien la mayor\u00eda de los orokin consideraban la cocina una actividad indigna de ellos, este tipo de recipientes eran utilizados con frecuencia por seres menos poderosos para proporcionar alimento a sus seres queridos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/EntratiLabs/ORKxPotLid",
+            "name": "Tapa de olla de cocina",
+            "description": "Los utensilios de cocina orokin deb\u00edan seguir cumpliendo con los m\u00e1s altos est\u00e1ndares est\u00e9ticos, como lo demuestra esta tapa de olla ricamente decorada.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
@@ -8339,6 +8888,13 @@
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/JadeShadows/JadeShadowsDinnerSetting",
+            "name": "Mantel individual para la mesa",
+            "description": "Ning\u00fan orokin que se precie se dignar\u00eda a comer a menos que la cena se hubiera servido previamente en una mesa tan elegantemente puesta como esta.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/JadeShadows/LisetPropCalibanDeluxeGhosts",
             "name": "Decoraci\u00f3n Heur\u00eddice",
             "description": "Invita a los esp\u00edritus del Otro Mundo a tu orbitador.",
@@ -8645,6 +9201,13 @@
             "uniqueName": "/Lotus/Types/Items/ShipDecos/MasteryTrophies/Rank36Trophy",
             "name": "Placa de Maestr\u00eda de Legendario Auricalco",
             "description": "Acu\u00f1ada para reconocer tu logro de haber alcanzado el rango 6 de Legendario.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/MasteryTrophies/Rank37Trophy",
+            "name": "Placa de maestr\u00eda legendaria de Sarvandium",
+            "description": "Acu\u00f1ada para reconocer tu logro de haber alcanzado el rango 7 de Legendario.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
@@ -8975,8 +9538,8 @@
         },
         {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/PlanetTrophies/PlanetTrophyErisBronze",
-            "name": "El Camino de Acero - Eris",
-            "description": "Un s\u00edmbolo por haber recorrido El Camino de Acero en Eris",
+            "name": "El Camino de Acero - Eris Mortem",
+            "description": "Un s\u00edmbolo por haber recorrido El Camino de Acero en Eris Mortem",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
@@ -9821,6 +10384,13 @@
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Plushies/PlushyAdis",
+            "name": "Floof de Adis",
+            "description": "Recuerda el 'nosotros'. Abraza a un viejo amigo, tal como era antes.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/Plushies/PlushyAmir",
             "name": "Floof de Amir",
             "description": "\u00a1Ahora puedes darle a Amir esos abrazos que tanto ama!",
@@ -10576,24 +11146,21 @@
             "name": "Exhibidor del bigote maestro de Movember (marco)",
             "description": "Un marco decorativo de Movember del bigote maestro, creado por Veroz, artista de la comunidad.",
             "codexSecret": false,
-            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
-            "excludeFromCodex": true
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Movember2026ShopkeepMustacheFrame",
             "name": "Exhibidor del bigote del comerciante de Movember (marco)",
             "description": "Un marco decorativo de Movember del bigote del comerciante, creado por Veroz, artista de la comunidad.",
             "codexSecret": false,
-            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
-            "excludeFromCodex": true
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Movember2026TuskerMustacheFrame",
             "name": "Exhibidor del bigote Tusker de Movember (marco)",
             "description": "Un marco decorativo de Movember del bigote Tusker, creado por Veroz, artista de la comunidad.",
             "codexSecret": false,
-            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
-            "excludeFromCodex": true
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/OrnamentDomestikDrone",
@@ -10655,6 +11222,51 @@
             "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2026SquarePictureFrame",
             "name": "Exhibidor de los D\u00edas Estelares (marco cuadrado)",
             "description": "Un exhibidor creado para los D\u00edas Estelares por DarikaArt, artista de la comunidad.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2027BlackRainPictureFrame",
+            "name": "Exhibidor de Lluvia Negra de los D\u00edas Estelares (marco)",
+            "description": "Una exhibici\u00f3n creada para los D\u00edas Estelares por __seraph000, artista de la comunidad.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2027CirclePictureFrame",
+            "name": "Exhibidor de Consciente de los D\u00edas Estelares (marco circular)",
+            "description": "Un exhibidor creado para los D\u00edas Estelares por __seraph000, artista de la comunidad.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/StarDays2027EyePictureFrame",
+            "name": "Exhibidor de Ojo de los D\u00edas Estelares (marco)",
+            "description": "Un exhibidor creado para los D\u00edas Estelares por __seraph000, artista de la comunidad.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Tennobaum2026OrnamentXenoAceCard",
+            "name": "Ornamento de carta de Portau festiva",
+            "description": "Decora tu orbitador con el toque festivo de un mundo m\u00e1s all\u00e1 del Sistema Origen con estas finas decoraciones.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Tennobaum2026OrnamentXenoFlower",
+            "name": "Ornamento de globo de xenoflora festivo",
+            "description": "Decora tu orbitador con el toque festivo de un mundo m\u00e1s all\u00e1 del Sistema Origen con estas finas decoraciones.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Tennobaum2026OrnamentXenoPokerChip",
+            "name": "Ornamento de ficha de la \u00daltima Flor festiva",
+            "description": "Decora tu orbitador con el toque festivo de un mundo m\u00e1s all\u00e1 del Sistema Origen con estas finas decoraciones.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
@@ -10925,6 +11537,34 @@
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/CommunityFornaxDrownersPoster",
+            "name": "Exhibidor de los Sumergidos de Fornax de la comunidad",
+            "description": "Un exhibidor de un p\u00f3ster mostrando a Brysko y al Hunra, creado por Eleanor Grootch, artista de la comunidad.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/CommunityTauPremiumPortrait",
+            "name": "Exhibidor de Brysko y Laika de la comunidad",
+            "description": "Una elaborada exhibici\u00f3n que muestra a Brysko y su sabueso Laika en Fornax, creado por ZliDe, artista de la comunidad.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/LisetPropBaroKiTeerXenofloraPedestal",
+            "name": "Decoraci\u00f3n de pedestal de xenoflora",
+            "description": "En los pasillos de la Academia Tauron, se colocaron r\u00e9plicas de la flora tan esencial para la paz como silenciosos recordatorios.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/LisetPropBryskoHat",
+            "name": "Decoraci\u00f3n de sombrero de Brysko",
+            "description": "El sombrero de Brysko lo acompa\u00f1\u00f3 en las alegr\u00edas y las tristezas, tan fiable como su pistola e igual de indispensable.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/LisetPropMetalLotus1mPatch",
             "name": "Parche de xenoflora (1 m)",
             "description": "Un parche de 1 m de xenoflora de Tau para decorar tu orbitador.",
@@ -11066,6 +11706,475 @@
             "excludeFromCodex": true
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/LisetPropTauPortauTable",
+            "name": "Decoraci\u00f3n Mesa de Portau",
+            "description": "Lleva la emoci\u00f3n y la sofisticaci\u00f3n de Portau a tu orbitador con esta pieza \u00fanica. Desaf\u00eda a la casa automatizada o a otros tenno a acumular fichas\u2026 \u00a1si la suerte te acompa\u00f1a!",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Tau/LisetPropTauSlotMachine",
+            "name": "Decoraci\u00f3n Buf\u00f3n de Tres Ojos",
+            "description": "Esta decoraci\u00f3n es una r\u00e9plica muy realista, pero no tiene conciencia propia y no gira. ",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/AlbrechtsChair",
+            "name": "Decoraci\u00f3n Taburete de trabajo de Albrecht",
+            "description": "Inquietantemente realista, pero esta r\u00e9plica del taburete favorito de Albrecht no se va a ir por arte de magia.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/AlbrechtsDesk",
+            "name": "Decoraci\u00f3n Banco de trabajo de Albrecht",
+            "description": "Una r\u00e9plica del banco de trabajo de Albrecht de su Sanctum Novum, donde cre\u00f3 a Brysko, junto con muchos otros dispositivos esot\u00e9ricos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoBarA",
+            "name": "Decoraci\u00f3n Barra de la \u00daltima Flor",
+            "description": "Dise\u00f1ada para el uso de los conscientes, esta r\u00e9plica te permite recrear el ambiente del opulento Sal\u00f3n de la \u00daltima Flor en tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoBedA",
+            "name": "Decoraci\u00f3n Tumbona de la \u00daltima Flor",
+            "description": "El m\u00e1ximo lujo para los clientes de la \u00daltima Flor, ahora disponible para uso exclusivo en tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoLandmarkFernA",
+            "name": "Decoraci\u00f3n Frondulita de la \u00daltima Flor",
+            "description": "Este crecimiento cristalino, desplazado del paisaje del elegante Sal\u00f3n de la \u00daltima Flor, evoca la vegetaci\u00f3n de la tierra y, a la vez, se burla de ella.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoLandmarkPalmA",
+            "name": "Decoraci\u00f3n Topiaroides d\u00e9ndricos de la \u00daltima Flor",
+            "description": "Este crecimiento cristalino, extra\u00eddo del paisaje del elegante Sal\u00f3n de la \u00daltima Flor, evoca la vegetaci\u00f3n terrestre a la vez que la ridiculiza. Al m\u00e1s puro estilo de los conscientes, este ejemplar est\u00e1 en proceso de transformarse en una luminaria.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoLandmarkPalmB",
+            "name": "Decoraci\u00f3n Torre d\u00e9ndrica de la \u00daltima Flor",
+            "description": "Este crecimiento cristalino, extra\u00eddo del paisaje del elegante Sal\u00f3n de la \u00daltima Flor, evoca la vegetaci\u00f3n terrestre a la vez que la ridiculiza. Al m\u00e1s puro estilo de los conscientes, este ejemplar est\u00e1 en proceso de transformarse en una luminaria.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantA",
+            "name": "Decoraci\u00f3n Capullos espr\u00e1ticos de la \u00daltima Flor",
+            "description": "Este brote espr\u00e1tico ha sido cuidadosamente cultivado para que crezca con un patr\u00f3n espiral distintivo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantB",
+            "name": "Decoraci\u00f3n Arbustos espr\u00e1ticos de la \u00daltima Flor",
+            "description": "Una vez cultivado para que crezca con el distintivo patr\u00f3n en espiral preferido por los conscientes, el arbusto espr\u00e1tico continuar\u00e1 creciendo sin intervenci\u00f3n, aunque su altura se ver\u00e1 reducida.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantC",
+            "name": "Decoraci\u00f3n Crecimiento nikeano de la \u00daltima Flor",
+            "description": "Cuidado con los bordes afilados de este joven crecimiento nikeano, la pesadilla de los clientes inestables que salen del Sal\u00f3n de la \u00daltima Flor.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantD",
+            "name": "Decoraci\u00f3n Reto\u00f1o nikeano de la \u00daltima Flor",
+            "description": "La planta nikeana madura carece de la agudeza de su juventud y ha adquirido una distintiva elegancia consciente.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/CasinoPlantE",
+            "name": "Foliax nikeano de la \u00daltima Flor",
+            "description": "Este crecimiento cristalino, desplazado del paisaje del glamuroso Sal\u00f3n de la \u00daltima Flor, ha prescindido del crecimiento de apariencia natural en favor de algo completamente consciente.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewsStandCasinoA",
+            "name": "Quiosco del Diario de Fornax de la \u00daltima Flor",
+            "description": "El quiosco de peri\u00f3dicos sindicado del Diario de Fornax, ubicado en el Sal\u00f3n de la \u00daltima Flor, se utiliza para la venta y exhibici\u00f3n de sus peri\u00f3dicos diarios. Peri\u00f3dicos y Fontis no incluidos. ",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewsStandDocksA",
+            "name": "Quiosco del Diario de Fornax del Colector",
+            "description": "El quiosco del Diario de Fornax, ubicado en el Colector 90-BF, se utiliza para la venta y exhibici\u00f3n de sus peri\u00f3dicos diarios. Peri\u00f3dicos y Fontis no incluidos. ",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewsStandJunkyardA",
+            "name": "Quiosco del Diario de Fornax del Oxijard\u00edn",
+            "description": "El quiosco de peri\u00f3dicos sindicado del Diario de Fornax, ubicado en el Antiguo Oxijard\u00edn, se utiliza para la venta y exhibici\u00f3n de sus peri\u00f3dicos diarios. Peri\u00f3dicos y Fontis no incluidos. ",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue2Poster",
+            "name": "Exhibidor P\u00e1gina del peri\u00f3dico sobre la deuda de los Transportistas",
+            "description": "La portada de un ejemplar del Diario de Fornax. Se obtiene como recompensa por completar el misterio de la deuda de los Transportistas en Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue5Poster",
+            "name": "Exhibidor P\u00e1gina del peri\u00f3dico sobre el esc\u00e1ndalo en la \u00daltima Flor",
+            "description": "La portada de un ejemplar del Diario de Fornax. Se obtiene como recompensa por completar el misterio del esc\u00e1ndalo en la \u00daltima Flor en Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperClue7Poster",
+            "name": "Exhibidor P\u00e1gina del peri\u00f3dico sobre el Primer Bloque",
+            "description": "La portada de un ejemplar de Diario de Fornax. Se obtiene como recompensa por completar el Misterio del Primer Bloque en Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperSingleA",
+            "name": "El peri\u00f3dico del Diario de Fornax",
+            "description": "Un ejemplar completo del Diario de Fornax. Se obtiene como recompensa por completar los tres misterios originales en Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/NewspaperStackA",
+            "name": "Pila de peri\u00f3dicos del Diario de Fornax",
+            "description": "\u00a1Todas las noticias del d\u00eda en que se compr\u00f3! Lo cual probablemente sea diferente a la situaci\u00f3n actual, dado que est\u00e1 en exhibici\u00f3n.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceBloom",
+            "name": "Decoraci\u00f3n As de N\u00e9ctares",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceCore",
+            "name": "Decoraci\u00f3n As de N\u00facleos",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceMoon",
+            "name": "Decoraci\u00f3n As de Lunas",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardAceSun",
+            "name": "Decoraci\u00f3n As de Soles",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackBloom",
+            "name": "Decoraci\u00f3n Jota de N\u00e9ctares",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackCore",
+            "name": "Decoraci\u00f3n Jota de N\u00facleos",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackMoon",
+            "name": "Decoraci\u00f3n Jota de Lunas",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJackSun",
+            "name": "Decoraci\u00f3n Jota de Soles",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardJoker",
+            "name": "Decoraci\u00f3n Comod\u00edn",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingBloom",
+            "name": "Decoraci\u00f3n Rey de N\u00e9ctares",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingCore",
+            "name": "Decoraci\u00f3n Rey de N\u00facleos",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingMoon",
+            "name": "Decoraci\u00f3n Rey de Lunas",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardKingSun",
+            "name": "Decoraci\u00f3n Rey de Soles",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenBloom",
+            "name": "Decoraci\u00f3n Reina de N\u00e9ctares",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenCore",
+            "name": "Decoraci\u00f3n Reina de N\u00facleos",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenMoon",
+            "name": "Decoraci\u00f3n Reina de Lunas",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PlayingCardQueenSun",
+            "name": "Decoraci\u00f3n Reina de Soles",
+            "description": "Una carta individual de Portau. En alg\u00fan lugar, a alguien le falta una carta en su mazo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChip",
+            "name": "Decoraci\u00f3n Ficha de la \u00daltima Flor",
+            "description": "Una ficha \u00fanica de la \u00daltima Flor como recuerdo de tu estancia en Fornax.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommon",
+            "name": "Decoraci\u00f3n Bit de Fornax",
+            "description": "Un solo bit no sirve para mucho m\u00e1s que como decoraci\u00f3n para tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileA",
+            "name": "Decoraci\u00f3n Pu\u00f1ado de bits",
+            "description": "Un pu\u00f1ado de bits. Estos no se pueden canjear por fichas, pero se pueden usar como decoraci\u00f3n.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileB",
+            "name": "Decoraci\u00f3n Pila peque\u00f1a de bits",
+            "description": "Una pila peque\u00f1a de bits. Estos no se pueden canjear por fichas, pero se pueden usar como decoraci\u00f3n.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileC",
+            "name": "Decoraci\u00f3n Pila grande de bits",
+            "description": "Una pila grande de bits. Estos no se pueden canjear por fichas, pero se pueden usar como decoraci\u00f3n.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonPileD",
+            "name": "Decoraci\u00f3n Pila de bits",
+            "description": "Una impresionante pila de bits. Estos no se pueden canjear por fichas, pero se pueden usar como decoraci\u00f3n.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolen",
+            "name": "Decoraci\u00f3n Bit robado de la \u00daltima Flor",
+            "description": "En Fornax, la moneda se vuelve roja cuando se reporta como robada. Este bit recuperado ser\u00e1 una decoraci\u00f3n llamativa para tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileA",
+            "name": "Decoraci\u00f3n Pu\u00f1ado de bits robados",
+            "description": "Un pu\u00f1ado de bits robados recuperados de los rufianes Sumergidos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileB",
+            "name": "Decoraci\u00f3n Pila peque\u00f1a de bits robados",
+            "description": "Una peque\u00f1a pila de bits robados recuperados de los rufianes Sumergidos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileC",
+            "name": "Decoraci\u00f3n Pila grande de bits robados",
+            "description": "Una gran pila de bits robados recuperados de los rufianes Sumergidos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipCommonStolenPileD",
+            "name": "Decoraci\u00f3n Pila de bits robados",
+            "description": "Una impresionante pila de bits robados, recuperados de los rufianes Sumergidos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileA",
+            "name": "Decoraci\u00f3n Pu\u00f1ado de fichas",
+            "description": "No es suficiente para apostar, pero s\u00ed para lucir bien en tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileB",
+            "name": "Decoraci\u00f3n Pila peque\u00f1a de fichas",
+            "description": "El resultado de una noche de fiesta discreta. A veces, la mejor parte de la suerte consiste en saber cu\u00e1ndo retirarse.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileC",
+            "name": "Decoraci\u00f3n Pila grande de fichas",
+            "description": "La suerte sonri\u00f3 al ganador de estas fichas de Portau. Recordatorio: este adorno no es de curso legal.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipPileD",
+            "name": "Decoraci\u00f3n Pila de fichas",
+            "description": "Dicen que no hay que acumular las ganancias en la mesa, \u00a1pero en la privacidad de tu orbitador, puedes acumularlas sin problema!",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolen",
+            "name": "Decoraci\u00f3n Ficha robada de la \u00daltima Flor",
+            "description": "Las fichas se vuelven rojas cuando se denuncia su robo; lamentablemente, este elemento disuasorio contra robos se convirti\u00f3 en un s\u00edmbolo de estatus en el inframundo.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileA",
+            "name": "Decoraci\u00f3n Pu\u00f1ado de fichas robadas",
+            "description": "Un pu\u00f1ado de fichas robadas recuperadas de los rufianes Sumergidos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileB",
+            "name": "Decoraci\u00f3n Pila peque\u00f1a de fichas robadas",
+            "description": "Una peque\u00f1a pila de fichas robadas recuperadas de los rufianes Sumergidos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileC",
+            "name": "Decoraci\u00f3n Pila grande de fichas robadas",
+            "description": "Una gran pila de fichas robadas recuperadas de los rufianes Sumergidos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/PortauPokerChipStolenPileD",
+            "name": "Decoraci\u00f3n Pila de fichas robadas",
+            "description": "Una impresionante pila de fichas robadas recuperadas de los rufianes Sumergidos.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SecurityBypass",
+            "name": "Decoraci\u00f3n Baip\u00e1s de seguridad de Fornax",
+            "description": "Este sistema de seguridad, antiguo pero a\u00fan funcional en su momento, permit\u00eda el reprocesamiento r\u00e1pido de las unidades de soporte vital de la Antigua Guerra.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientCageLarge",
+            "name": "Decoraci\u00f3n Caja fuerte grande de Fornax",
+            "description": "Un m\u00e9todo exc\u00e9ntrico para que los conscientes exhiban sus curiosidades. Esta variante de gran tama\u00f1o es bastante valiosa por s\u00ed misma.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientCageSmall",
+            "name": "Decoraci\u00f3n Caja fuerte peque\u00f1a de Fornax",
+            "description": "Un m\u00e9todo peculiar para que los conscientes exhiban sus curiosidades. Esta peque\u00f1a variante est\u00e1 pensada para destacar objetos particularmente especiales.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugCrate",
+            "name": "Decoraci\u00f3n Cajas de consignaci\u00f3n de n\u00e9ctar",
+            "description": "Estas cajas de env\u00edo, ahora vac\u00edas, pueden colocarse de forma segura alrededor de tu orbitador sin temor a represalias por parte del Hunra.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugUrn",
+            "name": "Decoraci\u00f3n Maceta cerrada (flora)",
+            "description": "Las flores que se encuentren en esta maceta deben incubarse con cuidado, protegidas por la tapa cerrada.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugUrnEmpty",
+            "name": "Decoraci\u00f3n Maceta vac\u00eda (flora)",
+            "description": "Esta maceta est\u00e1 vac\u00eda y lista para una nueva vida.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientDrugUrnOpen",
+            "name": "Decoraci\u00f3n Maceta abierta (flora)",
+            "description": "Las flores de esta maceta han brotado y est\u00e1n listas para ser cosechadas.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauFornax/SentientFinalSafeClosed",
+            "name": "Decoraci\u00f3n Caja fuerte del Hunra",
+            "description": "Esta r\u00e9plica vac\u00eda e inoperante de una de las cajas fuertes del Hunra es una pieza imponente que llama la atenci\u00f3n.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/Venus/ClemTennobaumDisplay",
             "name": "Exhibidor de Traves\u00eda por los Valles",
             "description": "Una exhibici\u00f3n festiva de Clem y Popcorn. Arte creado por Ritens.",
@@ -11127,6 +12236,13 @@
             "uniqueName": "/Lotus/Types/Items/ShipDecos/Venus/CrewmanBootTrophy",
             "name": "Trofeo Bota",
             "description": "Un trofeo de una preciada presa.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/BaseFishTrophy"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/Venus/OroMoonIntact",
+            "name": "Decoraci\u00f3n Lua intacta",
+            "description": "Una Lua intacta, ahora conmemorada en esta decoraci\u00f3n.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/BaseFishTrophy"
         },
@@ -12979,6 +14095,13 @@
             "parentName": "/Lotus/Types/Items/ShipDecos/BaseFishTrophy"
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/BryskoBobbleHead",
+            "name": "Estatua tambaleante - Brysko",
+            "description": "Una peque\u00f1a y tambaleante estatua de Brysko.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/CCTeamAHeavyBobbleHead",
             "name": "Estatua Tambaleante - Ved Xol",
             "description": "Una peque\u00f1a y tambaleante estatua de Ved Xol.",
@@ -13219,6 +14342,37 @@
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/CitrinePrimeBobbleHead",
+            "name": "Estatua tambaleante - Citrine Prime",
+            "description": "Una peque\u00f1a y tambaleante estatua de Citrine Prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/CleavingGlaiveScrawlPosterA",
+            "name": "Est\u00e9ncil de garabato de la Glaive Cortante",
+            "description": "Un est\u00e9ncil para tu orbitador que muestra el orgulloso s\u00edmbolo de la Glaive Cortante.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/CleavingGlaiveScrawlPosterB",
+            "name": "Est\u00e9ncil de la Glaive Cortante de las Antiguas Costumbres",
+            "description": "Recuerda las Antiguas Costumbres con este est\u00e9ncil de Glaive Cortante para tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/CleavingGlaiveScrawlPosterC",
+            "name": "Est\u00e9ncil de blas\u00f3n de la Glaive Cortante",
+            "description": "El emblema de la Glaive Cortante se muestra con orgullo en un est\u00e9ncil para tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/ClemBobbleHead",
             "name": "Estatua Tambaleante - Clem",
             "description": "Una peque\u00f1a y tambaleante estatua de Clem.",
@@ -13240,6 +14394,13 @@
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
             "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/CommunityKullervoPrimeStyanaxPrimeDisplay",
+            "name": "Exhibidor Hermanos de armas Prime",
+            "description": "Este exhibidor rinde homenaje a dos guerreros unidos para siempre por la batalla. Creado por Kirdy, artista de la comunidad.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ChildDrawingBase"
         },
         {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/CommunityLyonDisplay",
@@ -13905,6 +15066,22 @@
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/GlaiveExcaliburMuralPoster",
+            "name": "Mural de Excalibur",
+            "description": "Un magn\u00edfico mural para exhibir en tu orbitador que evoca el poder y la nobleza de Excalibur.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/GlaiveUrielMuralPoster",
+            "name": "Mural de Uriel",
+            "description": "Una obra tortuosa que aterrorizar\u00e1 tu orbitador con la furia aterradora de Uriel. ",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/GlassmakerBobbleHead",
             "name": "Estatua Tambaleante - Nihil",
             "description": "Una peque\u00f1a y tambaleante estatua de Nihil.",
@@ -14070,6 +15247,13 @@
             "uniqueName": "/Lotus/Types/Items/ShipDecos/GrineerNightwatchMarineBobbleHead",
             "name": "Estatua Tambaleante - Lancero Avizor Nocturno",
             "description": "Una peque\u00f1a y tambaleante estatua de un lancero avizor nocturno grineer.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/GyrePrimeBobbleHead",
+            "name": "Estatua tambaleante - Gyre Prime",
+            "description": "Una peque\u00f1a estatua tambaleante de Gyre Prime.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
@@ -14504,12 +15688,26 @@
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/KullervoPrimeBobbleHead",
+            "name": "Estatua tambaleante - Kullervo Prime",
+            "description": "Una peque\u00f1a y tambaleante estatua de Kullervo Prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/KuvaMetaBallOrnament",
             "name": "Gl\u00f3bulo de Kuva",
             "description": "Medita sobre la sangre ancestral con esta decoraci\u00f3n para el orbitador.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
             "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/LaikaStatue",
+            "name": "Estatua de Laika",
+            "description": "Adorna tu orbitador con esta decoraci\u00f3n que representa a Laika, la fiel compa\u00f1era de Brysko.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/LavosDeviceDeco",
@@ -14920,6 +16118,13 @@
             "description": "Un sonido como ning\u00fan otro. Rasguea una oda a Lotus con este Shawzin dorado y violeta. Toca este instrumento equipando y usando el gesto incluido del Shawzin.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/LotusShawzinPlayableBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/LisetPropMafiaBloomDrone",
+            "name": "Dron Domestik Kastellan",
+            "description": "Concede a este dron tan trabajador una especie de jubilaci\u00f3n con una tranquila patrulla de tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/LisetPropMandolin",
@@ -15386,8 +16591,7 @@
             "name": "Exhibidor de Sirius & Orion de Movember de la comunidad",
             "description": "Un exhibidor de Movember de Sirius & Orion, creado por Veroz, artista de la comunidad.",
             "codexSecret": false,
-            "parentName": "/Lotus/Types/Items/ShipDecos/ChildDrawingBase",
-            "excludeFromCodex": true
+            "parentName": "/Lotus/Types/Items/ShipDecos/ChildDrawingBase"
         },
         {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/MummyQuestVessel",
@@ -15720,6 +16924,41 @@
             "uniqueName": "/Lotus/Types/Items/ShipDecos/NyxPrimeBobbleHead",
             "name": "Estatua Tambaleante - Nyx Prime",
             "description": "Una peque\u00f1a y tambaleante estatua de Nyx Prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/OSTFruitCNew",
+            "name": "Tub\u00e9rculo Borgon",
+            "description": "Con un sabor \u00e1cido y un ligero toque amargo, este ingrediente b\u00e1sico de los ostronitas se sirve con frecuencia en platos picantes.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/OSTxFishChunkB",
+            "name": "Filete de tralok enganchado",
+            "description": "El tralok es un gusto adquirido para todos, excepto para los ostronitas, que lo utilizan para cocinar su tradicional guiso Lok-da.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/OSTxMeatChunkA",
+            "name": "Filete de horrasque enganchado",
+            "description": "Filete de horrasque, un manjar muy apreciado. Directamente de los Valles del Orbe a tu mesa.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/OSTxMeatChunkC",
+            "name": "Jarrete de horrasque enganchado",
+            "description": "El jarrete de horrasque, anta\u00f1o un plato campesino, ahora se considera un plato de alta cocina. Se recomienda cocinarlo lentamente a la parrilla.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/OSTxMeatChunkD",
+            "name": "Costilla de horrasque enganchada",
+            "description": "La costilla de horrasque, cocinada verticalmente, se ha convertido en un manjar muy apreciado en todo el sistema.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
@@ -16266,9 +17505,40 @@
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/StyanaxPrimeBobbleHead",
+            "name": "Estatua tambaleante - Styanax Prime",
+            "description": "Una peque\u00f1a estatua tambaleante de Styanax Prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/SummerGameFestPoster",
             "name": "Exhibidor de Protea de Can\u00edcula",
             "description": "No hay nada como relajarse y disfrutar del atardecer despu\u00e9s de una buena batalla de Soaktron.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/SumpScrawlPosterA",
+            "name": "Est\u00e9ncil Kigah de la Fosa",
+            "description": "El s\u00edmbolo del temible se\u00f1or de la Fosa, Kigah, garabateado en un est\u00e9ncil para tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/SumpScrawlPosterB",
+            "name": "Est\u00e9ncil de garabatos de guerra de la Fosa",
+            "description": "Saquea y roba con el s\u00edmbolo de la Fosa que se muestra en este est\u00e9ncil para tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/SumpScrawlPosterC",
+            "name": "Est\u00e9ncil Asalto de la Fosa",
+            "description": "Un s\u00edmbolo que infunde temor en todos los habitantes de Perita, garabateado en un est\u00e9ncil para tu orbitador.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem",
             "excludeFromCodex": true
@@ -16351,6 +17621,13 @@
             "uniqueName": "/Lotus/Types/Items/ShipDecos/TarotCardAtlas",
             "name": "Prex de Atlas",
             "description": "La piedra que destroza todo",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TarotCardBrysko",
+            "name": "Prex de Brysko",
+            "description": "El \u00faltimo warframe de Fornax",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
@@ -16673,6 +17950,13 @@
             "uniqueName": "/Lotus/Types/Items/ShipDecos/TarotCardYareli",
             "name": "Prex de Yareli",
             "description": "La Surfista",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/TauAlbrechtBobbleHead",
+            "name": "Estatua tambaleante - Albrecht Entrati",
+            "description": "Una peque\u00f1a y tambaleante estatua de Albrecht Entrati.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
@@ -17378,6 +18662,13 @@
             "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
         },
         {
+            "uniqueName": "/Lotus/Types/Items/ShipDecos/VorunaPrimeBobbleHead",
+            "name": "Estatua tambaleante - Voruna Prime",
+            "description": "Una peque\u00f1a estatua tambaleante de Voruna Prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/ShipDecos/ShipDecoItem"
+        },
+        {
             "uniqueName": "/Lotus/Types/Items/ShipDecos/WispPrimeBobbleHead",
             "name": "Estatua Tambaleante - Wisp Prime",
             "description": "Una peque\u00f1a estatua tambaleante de Wisp Prime.",
@@ -17727,7 +19018,7 @@
         },
         {
             "uniqueName": "/Lotus/Types/Items/ShipFeatureItems/ErisNavigationFeatureItem",
-            "name": "SEGMENTO DE NAVEGACI\u00d3N DE ERIS",
+            "name": "SEGMENTO DE NAVEGACI\u00d3N DE ERIS MORTEM",
             "description": "",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/NavigationFeatureItem",
@@ -18584,9 +19875,17 @@
             "showInInventory": false
         },
         {
-            "uniqueName": "/Lotus/Types/Items/SongItems/NightwaveFablesSongItem",
+            "uniqueName": "/Lotus/Types/Items/SongItems/NightwaveFablesSongByteSizeItem",
             "name": "A Byte-sized Adventure",
-            "description": "Una pista ambiental relajante para jugar F\u00e1bulas & Fronteras con tus mejores amigos.",
+            "description": "Una melod\u00eda chiptune para cuando solo te apetece una peque\u00f1a aventura. Disfr\u00fatala en el somacordio en tu orbitador.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Game/SongItem",
+            "showInInventory": false
+        },
+        {
+            "uniqueName": "/Lotus/Types/Items/SongItems/NightwaveFablesSongItem",
+            "name": "What Fables Are Made Of",
+            "description": "Una pista ambiental relajante para jugar F\u00e1bulas & Fronteras con tus mejores amigos. Disfr\u00fatala en el somacordio en tu orbitador.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Game/SongItem",
             "showInInventory": false
@@ -19461,6 +20760,30 @@
             "description": "Componente de fuselaje de la nave de desembarco Parallax",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/ShipComponentItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoChassisComponent",
+            "name": "Chasis de Brysko",
+            "description": "Componente del chasis del warframe Brysko.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoHelmetComponent",
+            "name": "Neur\u00f3pticas de Brysko",
+            "description": "Componente de las neur\u00f3pticas del warframe Brysko.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoSystemsComponent",
+            "name": "Sistemas de Brysko",
+            "description": "Componente de los sistemas del warframe Brysko.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+            "excludeFromCodex": true
         },
         {
             "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/AnimaChassisComponent",
@@ -20609,6 +21932,30 @@
             "description": "Componente de los sistemas del warframe Koumei.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeChassisComponent",
+            "name": "Chasis de Kullervo Prime",
+            "description": "Componente del chasis de Kullervo Prime",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+            "primeSellingPrice": 45
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeHelmetComponent",
+            "name": "Neur\u00f3pticas de Kullervo Prime",
+            "description": "Componente de las neur\u00f3pticas de Kullervo Prime",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+            "primeSellingPrice": 100
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeSystemsComponent",
+            "name": "Sistemas de Kullervo Prime",
+            "description": "Componente de los sistemas del warframe Kullervo Prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/WarframeComponentItem",
+            "primeSellingPrice": 45
         },
         {
             "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/LOKIChassisComponent",
@@ -24913,6 +26260,30 @@
             "primeSellingPrice": 15
         },
         {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeBarrel",
+            "name": "Ca\u00f1\u00f3n de Rauta Prime",
+            "description": "Un componente de fabricaci\u00f3n de arma prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+            "primeSellingPrice": 15
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeReceiver",
+            "name": "Receptor de Rauta Prime",
+            "description": "Un componente de fabricaci\u00f3n de arma prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+            "primeSellingPrice": 100
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeStock",
+            "name": "Culata de Rauta Prime",
+            "description": "Un componente de fabricaci\u00f3n de arma prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+            "primeSellingPrice": 45
+        },
+        {
             "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/RedeemerPrimeBlade",
             "name": "Hoja de Redeemer Prime",
             "description": "Un componente de fabricaci\u00f3n de arma prime.",
@@ -25028,6 +26399,56 @@
             "codexSecret": false,
             "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
             "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunBarrel",
+            "name": "Ca\u00f1\u00f3n de Vondar",
+            "description": "Un componente de fabricaci\u00f3n de arma.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunReceiver",
+            "name": "Receptor de Vondar",
+            "description": "Un componente de fabricaci\u00f3n de arma.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentBryskoShotgunStock",
+            "name": "Culata de Vondar",
+            "description": "Un componente de fabricaci\u00f3n de arma.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistLeftGauntlet",
+            "name": "Guante izquierdo de Lluvia & Luz",
+            "description": "Un componente de fabricaci\u00f3n de arma.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistRightGauntlet",
+            "name": "Guante derecho de Lluvia & Luz",
+            "description": "Un componente de fabricaci\u00f3n de arma.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntTonfaBlade",
+            "name": "Hoja de Dabormu",
+            "description": "Un componente de fabricaci\u00f3n de arma.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase"
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntTonfaHandle",
+            "name": "Empu\u00f1adura de Dabormu",
+            "description": "Un componente de fabricaci\u00f3n de arma.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase"
         },
         {
             "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/ShadePrimeCarapace",
@@ -25807,6 +27228,22 @@
             "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase"
         },
         {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeBlade",
+            "name": "Hoja de Vitrica Prime",
+            "description": "Un componente de fabricaci\u00f3n de arma prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+            "primeSellingPrice": 45
+        },
+        {
+            "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeHandle",
+            "name": "Empu\u00f1adura de Vitrica Prime",
+            "description": "Un componente de fabricaci\u00f3n de arma prime.",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
+            "primeSellingPrice": 100
+        },
+        {
             "uniqueName": "/Lotus/Types/Recipes/Weapons/WeaponParts/VolnusPrimeHandle",
             "name": "Empu\u00f1adura de Volnus Prime",
             "description": "Un componente de fabricaci\u00f3n de arma prime.",
@@ -25964,6 +27401,14 @@
             "description": "Ve a Varzia para intercambiar Aya y Aya Real por equipamiento exclusivo.",
             "codexSecret": false,
             "parentName": "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/LastChanceItemA",
+            "excludeFromCodex": true
+        },
+        {
+            "uniqueName": "/Lotus/Types/TauFornax/Quest/OneMillionChipsItem",
+            "name": "Apuesta de un mill\u00f3n de fichas",
+            "description": "",
+            "codexSecret": false,
+            "parentName": "/Lotus/Types/Items/MiscItems/MiscItemBase",
             "excludeFromCodex": true
         },
         {

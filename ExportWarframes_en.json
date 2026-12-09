@@ -1663,7 +1663,45 @@
                 {
                     "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
                     "abilityName": "Wrathful Advance",
-                    "description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\r\n(HOLD) Teleport to any marked location."
+                    "description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\r\n(HOLD) Teleport to any marked location. Teleport near an enemy to strike with a Heavy Attack."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxBladesAbility",
+                    "abilityName": "Recompense",
+                    "description": "Kullervo surrounds himself with daggers. Each dagger that strikes an enemy restores his health, but each dagger that misses an enemy strikes Kullervo, dealing a bit of damage. When Kullervo has max Health, he receives Overguard from struck enemies."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxLinkAbility",
+                    "abilityName": "Collective Curse",
+                    "description": "Kullervo sends forth a curse that binds enemies. When a cursed enemy takes damage from him, every other cursed enemy also suffers a portion of that damage."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxFieldAbility",
+                    "abilityName": "Storm of Ukko",
+                    "description": "The Void answers Kullervo's invocation with a storm of daggers that rain down upon his enemies."
+                }
+            ],
+            "productCategory": "Suits"
+        },
+        {
+            "uniqueName": "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
+            "name": "Kullervo Prime",
+            "parentName": "/Lotus/Powersuits/PaxDuviricus/PaxDuviricusBaseSuit",
+            "description": "The golden promise of Kullervo's origin was cruelly undercut by his treacherous fate. Restore his dignity, and guide him to a new, better destiny.",
+            "health": 1005,
+            "shield": 0,
+            "armor": 625,
+            "stamina": 3,
+            "power": 200,
+            "codexSecret": false,
+            "masteryReq": 0,
+            "sprintSpeed": 1.1,
+            "passiveDescription": "Kullervo boasts +|EFFICIENCY|% Heavy Attack Efficiency and +|WINDUP|% Heavy Attack Wind Up Speed on all melee weapons.",
+            "abilities": [
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
+                    "abilityName": "Wrathful Advance",
+                    "description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\r\n(HOLD) Teleport to any marked location. Teleport near an enemy to strike with a Heavy Attack."
                 },
                 {
                     "abilityUniqueName": "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxBladesAbility",
@@ -4269,6 +4307,48 @@
                     "abilityUniqueName": "/Lotus/Powersuits/Choir/Abilities/ChoirEruptAbility",
                     "abilityName": "Glory on High",
                     "description": "Soar with destructive power. Use alternate-fire to detonate Judgments, causing an explosion of Jade Light. Enemies inside the Light's Judgment radius empower the explosion."
+                }
+            ],
+            "productCategory": "Suits"
+        },
+        {
+            "uniqueName": "/Lotus/Powersuits/Brysko/Brysko",
+            "name": "Brysko",
+            "parentName": "/Lotus/Powersuits/Brysko/BryskoBaseSuit",
+            "description": "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
+            "health": 675,
+            "shield": 200,
+            "armor": 600,
+            "stamina": 3,
+            "power": 175,
+            "codexSecret": false,
+            "masteryReq": 0,
+            "sprintSpeed": 1.1,
+            "passiveDescription": "CORE RETRIEVER: Upon receiving fatal damage, take control of Laika to collect the sentient cores needed to revive Brysko.",
+            "exalted": [
+                "/Lotus/Powersuits/Brysko/BryskoRevolver",
+                "/Lotus/Powersuits/Brysko/Hound/BryskoHoundSuit"
+            ],
+            "abilities": [
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoCardsAbility",
+                    "abilityName": "Deadman\u2019s Hand",
+                    "description": "Throw a volley of kinetic Portau cards, inflicting high <DT_ELECTRICITY_COLOR>Electricity Damage and Status Effect on nearby foes."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundAbility",
+                    "abilityName": "Takedown",
+                    "description": "Command Brysko\u2019s trusty hound Laika to round up nearby enemies, slowly drawing them in. Damage to any ensnared foe is distributed to all those afflicted."
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoGritAbility",
+                    "abilityName": "Blood Gambit",
+                    "description": "Finish the fight at any cost. With Blood Gambit active, upfront damage is reduced and the remainder is distributed as <DT_SLASH_COLOR>Slash Status Effect over time. Ability Attacks gain Life Steal and a large Multishot bonus. Kills have a chance to clear the <DT_SLASH_COLOR>Slash Status Effect. "
+                },
+                {
+                    "abilityUniqueName": "/Lotus/Powersuits/Brysko/Abilities/BryskoRevolverAbility",
+                    "abilityName": "Corecracker",
+                    "description": "Brandish the Corecracker, Brysko\u2019s devastating Exalted revolver. Kill shots spawn an oversphere that targets nearby enemies with precision blasts of <DT_SENTIENT_COLOR>Tau Damage and Status Effect."
                 }
             ],
             "productCategory": "Suits"
